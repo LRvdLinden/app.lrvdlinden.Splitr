@@ -56,6 +56,6 @@ Het project gebruikt gesynchroniseerde mappen (Xcode 16+): nieuwe bestanden in e
 
 ## Website
 
-`website/` is de complete site voor https://splitr.lrvdlinden.app: home, `privacy/` en `support/` (waar de app naar linkt), in het Nederlands, Frans en Engels (taalkeuze rechtsboven, automatisch op basis van de browser). Geen cookies, geen tracking; de lettertypen staan in `website/fonts/` (OFL). Upload de inhoud van de map naar de webroot van het subdomein.
+`website/` is de complete site voor https://splitr.lrvdlinden.app: home, `privacy/` en `support/` (waar de app naar linkt), in het Nederlands, Frans en Engels. De site opent altijd in de taal van het toestel; een eigen keuze geldt alleen voor dat bezoek. Cookiebanner zonder tracking; lettertypen (Inter, IBM Plex Mono, OFL) staan in `website/fonts/`. Teksten en pagina's worden gebouwd met `python3 tools/website/build_site.py` (teksten in `tools/website/strings.py`). Upload de inhoud van `website/` naar de webroot van het subdomein.
 
 Gemaakt door [LRvdLinden](https://lrvdlinden.app).

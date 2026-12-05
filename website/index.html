@@ -3,14 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Splitr: de rekening eerlijk delen</title>
-<meta name="description" content="Scan de bon, tik aan wie wat had en deel het bericht met je Tikkie-link. Splitr verdeelt de rekening tot op de cent. Voor iPhone en Apple Watch.">
+<title>Splitr: de rekening eerlijk delen, tot op de cent</title>
+<meta name="description" content="Scan de bon, tik aan wie wat had en deel het bericht met je Tikkie-link. Splitr verdeelt de rekening tot op de cent, voor iPhone en Apple Watch.">
 <link rel="canonical" href="https://splitr.lrvdlinden.app/">
-<meta name="theme-color" content="#0F7A5C">
+<link rel="alternate" hreflang="nl" href="https://splitr.lrvdlinden.app/">
+<link rel="alternate" hreflang="fr" href="https://splitr.lrvdlinden.app/">
+<link rel="alternate" hreflang="en" href="https://splitr.lrvdlinden.app/">
+<meta name="theme-color" content="#F3FAF6">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Splitr">
-<meta property="og:title" content="Splitr: de rekening eerlijk delen">
-<meta property="og:description" content="Scan de bon, tik aan wie wat had en deel het bericht met je Tikkie-link. Voor iPhone en Apple Watch.">
+<meta property="og:title" content="Splitr: de rekening eerlijk delen, tot op de cent">
+<meta property="og:description" content="Scan de bon, tik aan wie wat had en deel het bericht met je Tikkie-link. Splitr verdeelt de rekening tot op de cent, voor iPhone en Apple Watch.">
 <meta property="og:url" content="https://splitr.lrvdlinden.app/">
 <meta property="og:image" content="https://splitr.lrvdlinden.app/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -21,9 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preload" href="fonts/bowlby-one-sc.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="fonts.css">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Splitr: Bon delen","applicationCategory":"FinanceApplication","operatingSystem":"iOS 17, watchOS 10","description":"Scan de bon, tik aan wie wat had en deel het bericht met je Tikkie-link.","url":"https://splitr.lrvdlinden.app/","author":{"@type":"Person","name":"LRvdLinden","url":"https://lrvdlinden.app"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
@@ -31,20 +32,19 @@
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Naar de inhoud</a>
-
+<div class="topbar">
+  <ul class="container topbar__list">
+    <li><svg class="ic-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="tb1">Gratis, zonder reclame of tracking</span></li>
+    <li><svg class="ic-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="tb2">De bon wordt op je telefoon gelezen</span></li>
+    <li><svg class="ic-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="tb3">Voor iPhone, iPad en Apple Watch</span></li>
+  </ul>
+</div>
 <header class="nav">
   <div class="container nav__bar">
-    <a class="wordmark" href="./" aria-label="Splitr">
-      <svg class="wordmark__mark" viewBox="116 86 334 318" aria-hidden="true">
-        <path class="mk-paper" d="M126 108Q126 96 138 96H294Q306 96 306 108V380L296 368 286 380 276 368 266 380 256 368 246 380 236 368 226 380 216 368 206 380 196 368 186 380 176 368 166 380 156 368 146 380 136 368 126 380Z"/>
-        <rect class="mk-line" x="150" y="128" width="96" height="11" rx="5.5"/><rect class="mk-line" x="150" y="160" width="132" height="11" rx="5.5"/><rect class="mk-line" x="150" y="192" width="74" height="11" rx="5.5"/>
-        <rect class="mk-total" x="150" y="266" width="132" height="14" rx="7"/>
-        <circle class="mk-c1" cx="286" cy="372" r="46"/><circle class="mk-c2" cx="340" cy="372" r="46"/><circle class="mk-c3" cx="394" cy="372" r="46"/>
-      </svg>
-      <span>Splitr</span>
-    </a>
+    <a class="brand" href="./"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="114" fill="var(--c-mint)"/><path fill="var(--c-green)" d="M126 108Q126 96 138 96H294Q306 96 306 108V380L296 368 286 380 276 368 266 380 256 368 246 380 236 368 226 380 216 368 206 380 196 368 186 380 176 368 166 380 156 368 146 380 136 368 126 380Z"/><g fill="var(--c-green-soft)"><rect x="150" y="128" width="96" height="11" rx="5.5"/><rect x="150" y="160" width="132" height="11" rx="5.5"/><rect x="150" y="192" width="74" height="11" rx="5.5"/><rect x="150" y="224" width="112" height="11" rx="5.5"/></g><rect x="150" y="266" width="132" height="14" rx="7" fill="var(--c-mint)"/><g stroke="var(--c-mint)" stroke-width="10"><circle cx="286" cy="372" r="46" fill="var(--c-white)"/><circle cx="340" cy="372" r="46" fill="var(--c-mint-2)"/><circle cx="394" cy="372" r="46" fill="var(--c-deep)"/></g></svg><span>Splitr</span></a>
     <nav class="nav__links" aria-label="Hoofdmenu" data-i18n-attr="aria-label:navLabel">
-      <a href="#werking" data-i18n="navHow">Zo werkt het</a>
+      <a href="#functies" data-i18n="navFeatures">Functies</a>
+      <a href="#privacy" data-i18n="navPrivacy">Privacy</a>
       <a href="#vragen" data-i18n="navFaq">Vragen</a>
       <a href="support/" data-i18n="navSupport">Support</a>
     </nav>
@@ -58,187 +58,337 @@
 
 <main id="main">
 
-<!-- 1 · Hero: de verdeling zelf, om te proberen -->
-<section class="hero container" aria-labelledby="hero-title">
-  <div class="hero__text">
-    <h1 id="hero-title" data-i18n="heroTitle">De rekening, eerlijk gedeeld.</h1>
-    <p class="lead" data-i18n="heroLead">Scan de bon, tik aan wie wat had en deel het bericht.</p>
-    <div class="hero__actions">
-      <a class="btn btn--primary" href="#werking" data-i18n="heroCta">Zo werkt het</a>
-      <span class="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><span data-i18n="soon">Binnenkort in de App Store</span></span>
-    </div>
-  </div>
-
-  <div class="hero__visual" data-slot="hero-screen" data-kind="product" data-alt="Splitr: wie had wat">
-    <div class="screen diecut tilt-l" data-keep id="demo" data-reveal>
-      <div class="screen__head">
-        <span class="screen__title" data-i18n="demoTitle">Wie had wat?</span>
-        <span class="screen__hint" data-i18n="demoHint">Tik maar aan</span>
-      </div>
-      <ul class="totals" aria-live="polite">
-        <li><span class="badge p1" aria-hidden="true">J</span><span class="totals__name" data-i18n="demoMe">Jij</span><strong class="num" data-total="0">€23,40</strong></li>
-        <li><span class="badge p2" aria-hidden="true">S</span><span class="totals__name">Sanne</span><strong class="num" data-total="1">€18,10</strong></li>
-        <li><span class="badge p3" aria-hidden="true">M</span><span class="totals__name">Mark</span><strong class="num" data-total="2">€31,75</strong></li>
+<section class="hero">
+  <div class="container hero__grid">
+    <div class="hero__text">
+      <h1 data-i18n="heroTitle">De rekening eerlijk delen, tot op de cent</h1>
+      <ul class="checks">
+        <li><svg class="ic-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="hb1">Scan de bon, of open een foto of PDF van een online bon</span></li>
+        <li><svg class="ic-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="hb2">Tik per gerecht aan wie wat had; gedeeld wordt gelijk verdeeld</span></li>
+        <li><svg class="ic-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="hb3">Fooi eerlijk naar verhouding van wat ieder had</span></li>
+        <li><svg class="ic-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="hb4">Eén bericht voor de groep, met je eigen Tikkie-link</span></li>
       </ul>
-      <ul class="items" id="demo-items">
-        <li data-cents="675"><span class="items__name">Brood met dips</span><span class="items__price num">6,75</span><span class="items__who"><button type="button" class="chip-p p1" aria-pressed="true" data-item="0" data-person="0" aria-label="Jij: Brood met dips"><span>J</span></button><button type="button" class="chip-p p2" aria-pressed="true" data-item="0" data-person="1" aria-label="Sanne: Brood met dips"><span>S</span></button><button type="button" class="chip-p p3" aria-pressed="true" data-item="0" data-person="2" aria-label="Mark: Brood met dips"><span>M</span></button></span></li>
-        <li data-cents="450"><span class="items__name">Fles water 1L</span><span class="items__price num">4,50</span><span class="items__who"><button type="button" class="chip-p p1" aria-pressed="true" data-item="1" data-person="0" aria-label="Jij: Fles water 1L"><span>J</span></button><button type="button" class="chip-p p2" aria-pressed="true" data-item="1" data-person="1" aria-label="Sanne: Fles water 1L"><span>S</span></button><button type="button" class="chip-p p3" aria-pressed="true" data-item="1" data-person="2" aria-label="Mark: Fles water 1L"><span>M</span></button></span></li>
-        <li data-cents="1475"><span class="items__name">Pasta al tartufo</span><span class="items__price num">14,75</span><span class="items__who"><button type="button" class="chip-p p1" aria-pressed="true" data-item="2" data-person="0" aria-label="Jij: Pasta al tartufo"><span>J</span></button><button type="button" class="chip-p p2" aria-pressed="false" data-item="2" data-person="1" aria-label="Sanne: Pasta al tartufo"><span>S</span></button><button type="button" class="chip-p p3" aria-pressed="false" data-item="2" data-person="2" aria-label="Mark: Pasta al tartufo"><span>M</span></button></span></li>
-        <li data-cents="250"><span class="items__name">Coca-Cola</span><span class="items__price num">2,50</span><span class="items__who"><button type="button" class="chip-p p1" aria-pressed="true" data-item="3" data-person="0" aria-label="Jij: Coca-Cola"><span>J</span></button><button type="button" class="chip-p p2" aria-pressed="false" data-item="3" data-person="1" aria-label="Sanne: Coca-Cola"><span>S</span></button><button type="button" class="chip-p p3" aria-pressed="false" data-item="3" data-person="2" aria-label="Mark: Coca-Cola"><span>M</span></button></span></li>
-        <li data-cents="1250"><span class="items__name">Caesar salad</span><span class="items__price num">12,50</span><span class="items__who"><button type="button" class="chip-p p1" aria-pressed="false" data-item="4" data-person="0" aria-label="Jij: Caesar salad"><span>J</span></button><button type="button" class="chip-p p2" aria-pressed="true" data-item="4" data-person="1" aria-label="Sanne: Caesar salad"><span>S</span></button><button type="button" class="chip-p p3" aria-pressed="false" data-item="4" data-person="2" aria-label="Mark: Caesar salad"><span>M</span></button></span></li>
-        <li data-cents="2125"><span class="items__name">Ribeye 250g</span><span class="items__price num">21,25</span><span class="items__who"><button type="button" class="chip-p p1" aria-pressed="false" data-item="5" data-person="0" aria-label="Jij: Ribeye 250g"><span>J</span></button><button type="button" class="chip-p p2" aria-pressed="false" data-item="5" data-person="1" aria-label="Sanne: Ribeye 250g"><span>S</span></button><button type="button" class="chip-p p3" aria-pressed="true" data-item="5" data-person="2" aria-label="Mark: Ribeye 250g"><span>M</span></button></span></li>
-        <li data-cents="350"><span class="items__name">Speciaalbier</span><span class="items__price num">3,50</span><span class="items__who"><button type="button" class="chip-p p1" aria-pressed="false" data-item="6" data-person="0" aria-label="Jij: Speciaalbier"><span>J</span></button><button type="button" class="chip-p p2" aria-pressed="false" data-item="6" data-person="1" aria-label="Sanne: Speciaalbier"><span>S</span></button><button type="button" class="chip-p p3" aria-pressed="true" data-item="6" data-person="2" aria-label="Mark: Speciaalbier"><span>M</span></button></span></li>
-      </ul>
-      <p class="screen__foot"><span data-i18n="demoTip">Betaald €73,25, fooi €7,50 naar verhouding</span></p>
-    </div>
-  </div>
-</section>
-
-<!-- 2 · Switcher: drie momenten in de app -->
-<section class="moments" id="werking" aria-labelledby="moments-title">
-  <div class="container">
-    <h2 id="moments-title" data-i18n="momentsTitle">Van bon naar betaald</h2>
-    <div class="tabs" role="tablist" aria-label="Zo werkt het" data-i18n-attr="aria-label:navHow">
-      <button type="button" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true" data-i18n="tab1">Bon toevoegen</button>
-      <button type="button" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1" data-i18n="tab2">Delen</button>
-      <button type="button" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1" data-i18n="tab3">Bijhouden</button>
-    </div>
-
-    <div class="panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
-      <div class="panel__text">
-        <h3 data-i18n="p1Title">Scan, foto of PDF</h3>
-        <p data-i18n="p1Text">Een papieren bon scan je, een online bon open je als foto of PDF. Splitr leest elke regel op je telefoon zelf.</p>
+      <div class="hero__actions">
+        <div class="soon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 18.5h3"/></svg><span class="soon__text"><span class="soon__small" data-i18n="soonSmall">Binnenkort in de</span><span class="soon__big">App Store</span></span></div>
+        <a class="btn btn--outline" href="#functies" data-i18n="heroMore">Bekijk alle functies</a>
       </div>
-      <div class="panel__visual" data-slot="screen-scan" data-kind="product" data-alt="Splitr leest een bon">
-        <div class="receipt diecut tilt-r" data-keep data-reveal>
-          <p class="receipt__shop">TRATTORIA BELLA</p>
-          <ul class="receipt__lines">
-            <li><span>Brood met dips</span><span>6,75</span></li>
-            <li><span>Fles water 1L</span><span>4,50</span></li>
-            <li><span>Pasta al tartufo</span><span>14,75</span></li>
-            <li><span>Coca-Cola</span><span>2,50</span></li>
-            <li><span>Caesar salad</span><span>12,50</span></li>
-            <li><span>Ribeye 250g</span><span>21,25</span></li>
-            <li><span>Speciaalbier</span><span>3,50</span></li>
+      <ul class="platforms">
+        <li><b>iPhone</b> iOS 17+</li>
+        <li><b>iPad</b> iPadOS 17+</li>
+        <li><b>Apple Watch</b> watchOS 10+</li>
+      </ul>
+    </div>
+
+    <div class="stage" data-slot="hero-screen" data-kind="product">
+      <div class="stage__receipt float-a" aria-hidden="true">
+        <p class="rc__shop">TRATTORIA BELLA</p>
+        <p class="rc__line"><span>Pasta al tartufo</span><span>14,75</span></p>
+        <p class="rc__line"><span>Caesar salad</span><span>12,50</span></p>
+        <p class="rc__line"><span>Ribeye 250g</span><span>21,25</span></p>
+        <p class="rc__line rc__line--total"><span>TOTAAL</span><span>65,75</span></p>
+      </div>
+
+      <div class="phone" id="demo">
+        <div class="phone__screen">
+          <div class="ph-bar">
+            <span class="ph-bar__title" data-i18n="phTitle">Wie had wat?</span>
+            <span class="ph-bar__hint" data-i18n="phHint">Tik maar aan</span>
+          </div>
+          <ul class="ph-totals" aria-live="polite">
+            <li><span class="badge p1" aria-hidden="true">J</span><span class="ph-totals__name" data-i18n="phMe">Jij</span><strong data-total="0">€23,40</strong></li>
+            <li><span class="badge p2" aria-hidden="true">S</span><span class="ph-totals__name">Sanne</span><strong data-total="1">€18,10</strong></li>
+            <li><span class="badge p3" aria-hidden="true">M</span><span class="ph-totals__name">Mark</span><strong data-total="2">€31,75</strong></li>
           </ul>
-          <p class="receipt__total"><span>TOTAAL</span><span>65,75</span></p>
-        </div>
-        <p class="tag tag--check" data-keep data-i18n="p1Tag">7 regels herkend</p>
-      </div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
-      <div class="panel__text">
-        <h3 data-i18n="p2Title">Eén bericht voor de groep</h3>
-        <p data-i18n="p2Text">Plak je eigen Tikkie- of betaallink. Splitr zet de bedragen erbij, klaar voor WhatsApp.</p>
-      </div>
-      <div class="panel__visual" data-slot="screen-share" data-kind="product" data-alt="Het groepsbericht van Splitr">
-        <div class="share diecut tilt-l" data-keep data-reveal>
-          <p class="bubble" data-i18n="p2Bubble">Trattoria Bella, vr 4 dec
-Léon €23,40, Sanne €18,10, Mark €31,75
-Totaal €73,25 incl. €7,50 fooi.
-Sanne en Mark: wil je je deel via deze link betalen? Dank je!
-tikkie.me/pay/voorbeeld</p>
-          <div class="share__buttons">
-            <span class="chip chip--on" data-i18n="p2Copy">Kopieer bericht</span>
-            <span class="chip">WhatsApp</span>
-            <span class="chip" data-i18n="p2Tikkie">Open Tikkie</span>
+          <ul class="ph-items">
+            <li data-cents="675"><span class="ph-item__name">Brood met dips</span><span class="ph-item__price" data-money="675">€6,75</span><span class="ph-item__who"><button type="button" class="pchip p1" aria-pressed="true" data-person="0" aria-label="J: Brood met dips"><span>J</span></button><button type="button" class="pchip p2" aria-pressed="true" data-person="1" aria-label="S: Brood met dips"><span>S</span></button><button type="button" class="pchip p3" aria-pressed="true" data-person="2" aria-label="M: Brood met dips"><span>M</span></button></span></li>
+            <li data-cents="450"><span class="ph-item__name">Fles water 1L</span><span class="ph-item__price" data-money="450">€4,50</span><span class="ph-item__who"><button type="button" class="pchip p1" aria-pressed="true" data-person="0" aria-label="J: Fles water 1L"><span>J</span></button><button type="button" class="pchip p2" aria-pressed="true" data-person="1" aria-label="S: Fles water 1L"><span>S</span></button><button type="button" class="pchip p3" aria-pressed="true" data-person="2" aria-label="M: Fles water 1L"><span>M</span></button></span></li>
+            <li data-cents="1475"><span class="ph-item__name">Pasta al tartufo</span><span class="ph-item__price" data-money="1475">€14,75</span><span class="ph-item__who"><button type="button" class="pchip p1" aria-pressed="true" data-person="0" aria-label="J: Pasta al tartufo"><span>J</span></button><button type="button" class="pchip p2" aria-pressed="false" data-person="1" aria-label="S: Pasta al tartufo"><span>S</span></button><button type="button" class="pchip p3" aria-pressed="false" data-person="2" aria-label="M: Pasta al tartufo"><span>M</span></button></span></li>
+            <li data-cents="250"><span class="ph-item__name">Coca-Cola</span><span class="ph-item__price" data-money="250">€2,50</span><span class="ph-item__who"><button type="button" class="pchip p1" aria-pressed="true" data-person="0" aria-label="J: Coca-Cola"><span>J</span></button><button type="button" class="pchip p2" aria-pressed="false" data-person="1" aria-label="S: Coca-Cola"><span>S</span></button><button type="button" class="pchip p3" aria-pressed="false" data-person="2" aria-label="M: Coca-Cola"><span>M</span></button></span></li>
+            <li data-cents="1250"><span class="ph-item__name">Caesar salad</span><span class="ph-item__price" data-money="1250">€12,50</span><span class="ph-item__who"><button type="button" class="pchip p1" aria-pressed="false" data-person="0" aria-label="J: Caesar salad"><span>J</span></button><button type="button" class="pchip p2" aria-pressed="true" data-person="1" aria-label="S: Caesar salad"><span>S</span></button><button type="button" class="pchip p3" aria-pressed="false" data-person="2" aria-label="M: Caesar salad"><span>M</span></button></span></li>
+            <li data-cents="2125"><span class="ph-item__name">Ribeye 250g</span><span class="ph-item__price" data-money="2125">€21,25</span><span class="ph-item__who"><button type="button" class="pchip p1" aria-pressed="false" data-person="0" aria-label="J: Ribeye 250g"><span>J</span></button><button type="button" class="pchip p2" aria-pressed="false" data-person="1" aria-label="S: Ribeye 250g"><span>S</span></button><button type="button" class="pchip p3" aria-pressed="true" data-person="2" aria-label="M: Ribeye 250g"><span>M</span></button></span></li>
+            <li data-cents="350"><span class="ph-item__name">Speciaalbier</span><span class="ph-item__price" data-money="350">€3,50</span><span class="ph-item__who"><button type="button" class="pchip p1" aria-pressed="false" data-person="0" aria-label="J: Speciaalbier"><span>J</span></button><button type="button" class="pchip p2" aria-pressed="false" data-person="1" aria-label="S: Speciaalbier"><span>S</span></button><button type="button" class="pchip p3" aria-pressed="true" data-person="2" aria-label="M: Speciaalbier"><span>M</span></button></span></li>
+          </ul>
+          <div class="ph-foot">
+            <span><span data-i18n="phTotal">Totaal</span> <b data-money="7325">€73,25</b></span>
+            <span class="ph-foot__btn" data-i18n="phNext">Verder</span>
           </div>
         </div>
       </div>
-    </div>
 
-    <div class="panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
-      <div class="panel__text">
-        <h3 data-i18n="p3Title">Wie heeft al betaald?</h3>
-        <p data-i18n="p3Text">Vink af wie betaald heeft, op je iPhone of je Apple Watch. Vergeet iemand het, dan krijg jij een herinnering.</p>
-      </div>
-      <div class="panel__visual" data-slot="screen-track" data-kind="product" data-alt="Bijhouden wie betaald heeft">
-        <div class="track diecut tilt-r" data-keep data-reveal>
-          <p class="track__label" data-i18n="p3Open">Nog te ontvangen</p>
-          <p class="track__sum num" id="track-sum">€49,85</p>
-          <ul class="track__list">
-            <li><span class="badge p2" aria-hidden="true">S</span><span>Sanne</span><span class="num">€18,10</span>
-              <button type="button" class="paid" aria-pressed="false" data-cents="1810"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span class="visually-hidden" data-i18n="p3Mark">Markeer Sanne als betaald</span></button></li>
-            <li><span class="badge p3" aria-hidden="true">M</span><span>Mark</span><span class="num">€31,75</span>
-              <button type="button" class="paid" aria-pressed="false" data-cents="3175"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span class="visually-hidden" data-i18n="p3MarkM">Markeer Mark als betaald</span></button></li>
-          </ul>
+      <p class="float-card float-card--tip float-b" aria-hidden="true"><b data-money="750">+€7,50</b><span data-i18n="fl1">Fooi eerlijk verdeeld</span></p>
+      <p class="float-card float-card--paid float-c" aria-hidden="true"><svg class="ic-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="fl2">Sanne heeft betaald</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="features" id="functies" aria-labelledby="f-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="f-title" data-i18n="fTitle">Alles wat je aan tafel nodig hebt</h2>
+      <p class="lead" data-i18n="fLead">Splitr rekent zoals jij het zou doen, maar dan in een paar tikken en zonder fouten.</p>
+    </div>
+    <div class="bento">
+
+      <article class="card span4" data-reveal>
+        <div class="card__visual tint-mint">
+          <div class="v-receipt">
+            <p class="v-receipt__line"><span>Brood met dips</span><span>6,75</span></p>
+            <p class="v-receipt__line"><span>Pasta al tartufo</span><span>14,75</span></p>
+            <p class="v-receipt__line"><span>Caesar salad</span><span>12,50</span></p>
+            <p class="v-receipt__line"><span>Ribeye 250g</span><span>21,25</span></p>
+            <span class="v-receipt__scan" aria-hidden="true"></span>
+          </div>
+          <div class="v-sources">
+            <span class="v-pill v-pill--on" data-i18n="v1a">Scannen</span>
+            <span class="v-pill" data-i18n="v1b">Foto&#x27;s</span>
+            <span class="v-pill">PDF</span>
+          </div>
         </div>
+        <h3 data-i18n="c1t">Scan, foto of PDF</h3>
+        <p data-i18n="c1d">Scan een papieren bon of open een foto of PDF van een online bon. Splitr leest elke regel op je telefoon zelf; er gaat niets naar een server.</p>
+      </article>
+
+      <article class="card span2" data-reveal>
+        <div class="card__visual tint-peach v-center">
+          <p class="v-total" data-money="6575">€65,75</p>
+          <p class="v-ok"><svg class="ic-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="v2">klopt met de bon</span></p>
+        </div>
+        <h3 data-i18n="c2t">Klopt het totaal?</h3>
+        <p data-i18n="c2d">Splitr telt de regels op en vergelijkt ze met het totaal op de bon. Wijkt het af, dan zie je het meteen.</p>
+      </article>
+
+      <article class="card card--dark span2" data-reveal>
+        <div class="card__visual v-center">
+          <div class="v-chips">
+            <span class="pchip p1 is-on"><span>J</span></span>
+            <span class="pchip p2"><span>S</span></span>
+            <span class="pchip p3 is-on"><span>M</span></span>
+          </div>
+        </div>
+        <h3 data-i18n="c3t">Tik aan wie wat had</h3>
+        <p data-i18n="c3d">Per regel tik je de initialen aan. Iedereen houdt zijn eigen kleur.</p>
+      </article>
+
+      <article class="card span4" data-reveal>
+        <div class="card__visual tint-sky v-split">
+          <p class="v-split__item"><span data-i18n="v4">Brood met dips</span><b data-money="675">€6,75</b></p>
+          <div class="v-split__parts">
+            <p><span class="badge p1">J</span><b data-money="225">€2,25</b></p>
+            <p><span class="badge p2">S</span><b data-money="225">€2,25</b></p>
+            <p><span class="badge p3">M</span><b data-money="225">€2,25</b></p>
+          </div>
+        </div>
+        <h3 data-i18n="c4t">Gedeeld is gelijk verdeeld</h3>
+        <p data-i18n="c4d">Brood, water of een fles wijn voor de tafel? Tik meerdere mensen aan en Splitr verdeelt het tot op de cent, zonder dat er een cent overblijft.</p>
+      </article>
+
+      <article class="card span3" data-reveal>
+        <div class="card__visual tint-mint v-tip">
+          <div class="v-seg"><span data-i18n="v5a">Geen</span><span>10%</span><span class="is-on" data-i18n="v5c">Betaald €73,25</span></div>
+          <div class="v-bar" aria-hidden="true"><i class="p1" style="--w: 32"></i><i class="p2" style="--w: 24.7"></i><i class="p3" style="--w: 43.3"></i></div>
+        </div>
+        <h3 data-i18n="c5t">Fooi naar verhouding</h3>
+        <p data-i18n="c5d">Kies een percentage of vul het afgerekende bedrag in. Wie meer had, betaalt ook meer fooi.</p>
+      </article>
+
+      <article class="card span3" data-reveal>
+        <div class="card__visual tint-rose v-chat">
+          <p class="v-bubble"><span>Trattoria Bella</span><span data-i18n="v6a">Léon €23,40, Sanne €18,10, Mark €31,75</span><span data-i18n="v6b">Totaal €73,25 incl. €7,50 fooi.</span></p>
+        </div>
+        <h3 data-i18n="c6t">Eén bericht voor de groep</h3>
+        <p data-i18n="c6d">Alle bedragen per persoon in een kant-en-klaar bericht. Kopieer het of deel het direct in WhatsApp.</p>
+      </article>
+
+      <article class="card span4" data-reveal>
+        <div class="card__visual tint-peach v-link">
+          <p class="v-field"><span>tikkie.me/pay/…</span></p>
+          <span class="v-btn" data-i18n="v7">Open Tikkie</span>
+        </div>
+        <h3 data-i18n="c7t">Je eigen Tikkie- of betaallink</h3>
+        <p data-i18n="c7d">Maak je Tikkie of betaalverzoek in je bank-app en plak de link in Splitr; hij komt onder het bericht. Open Tikkie kopieert de bedragen voor je.</p>
+      </article>
+
+      <article class="card span2" data-reveal>
+        <div class="card__visual tint-mint v-paid">
+          <p><span class="badge p2">S</span><span>Sanne</span><span class="v-tick is-on"><svg class="ic-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></p>
+          <p><span class="badge p3">M</span><span>Mark</span><span class="v-tick"></span></p>
+        </div>
+        <h3 data-i18n="c8t">Wie heeft betaald?</h3>
+        <p data-i18n="c8d">Vink af wie zijn deel heeft overgemaakt. Je ziet altijd wat er nog openstaat.</p>
+      </article>
+
+      <article class="card span3" data-reveal>
+        <div class="card__visual tint-sky v-devices">
+          <div class="v-watch"><div class="v-watch__face"><span class="v-watch__label" data-i18n="v9">Nog te ontvangen</span><b data-money="3175">€31,75</b></div></div>
+          <div class="v-widget"><span data-i18n="v9">Nog te ontvangen</span><b data-money="4985">€49,85</b><span class="v-widget__row"><i class="badge p3">M</i><i class="badge p2">S</i></span></div>
+        </div>
+        <h3 data-i18n="c9t">Op je pols en beginscherm</h3>
+        <p data-i18n="c9d">Vink betalingen af op je Apple Watch, en zie met de widget wie je nog moet betalen.</p>
+      </article>
+
+      <article class="card span3" data-reveal>
+        <div class="card__visual tint-rose v-center">
+          <div class="v-notif">
+            <span class="v-notif__icon"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="114" fill="var(--c-mint)"/><path fill="var(--c-green)" d="M126 108Q126 96 138 96H294Q306 96 306 108V380L296 368 286 380 276 368 266 380 256 368 246 380 236 368 226 380 216 368 206 380 196 368 186 380 176 368 166 380 156 368 146 380 136 368 126 380Z"/><g fill="var(--c-green-soft)"><rect x="150" y="128" width="96" height="11" rx="5.5"/><rect x="150" y="160" width="132" height="11" rx="5.5"/><rect x="150" y="192" width="74" height="11" rx="5.5"/><rect x="150" y="224" width="112" height="11" rx="5.5"/></g><rect x="150" y="266" width="132" height="14" rx="7" fill="var(--c-mint)"/><g stroke="var(--c-mint)" stroke-width="10"><circle cx="286" cy="372" r="46" fill="var(--c-white)"/><circle cx="340" cy="372" r="46" fill="var(--c-mint-2)"/><circle cx="394" cy="372" r="46" fill="var(--c-deep)"/></g></svg></span>
+            <span class="v-notif__body"><span class="v-notif__head"><b>Splitr</b><span data-i18n="v10c">nu</span></span><b data-i18n="v10a">Nog niet betaald</b><span data-i18n="v10b">Mark moet je nog €31,75 voor Trattoria Bella.</span></span>
+          </div>
+        </div>
+        <h3 data-i18n="c10t">Herinneringen</h3>
+        <p data-i18n="c10d">Na een paar dagen nog niet betaald? Je krijgt een melding op je eigen telefoon; de ander merkt er niets van.</p>
+      </article>
+
+      <article class="card card--dark span2" data-reveal>
+        <div class="card__visual v-center">
+          <svg class="v-faceid" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 14V9a5 5 0 0 1 5-5h5M34 4h5a5 5 0 0 1 5 5v5M44 34v5a5 5 0 0 1-5 5h-5M14 44H9a5 5 0 0 1-5-5v-5M16 17v4M32 17v4M24 17v9h-2M17 33c4 3 10 3 14 0"/></svg>
+        </div>
+        <h3 data-i18n="c11t">Face ID</h3>
+        <p data-i18n="c11d">Vergrendel Splitr als je wilt. Het ontgrendelen regelt iOS zelf.</p>
+      </article>
+
+      <article class="card span4" data-reveal>
+        <div class="card__visual tint-mint v-history">
+          <p class="v-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span data-i18n="v12">Zoek bonnen of namen</span></p>
+          <p class="v-row"><span><b>Trattoria Bella</b><small data-i18n="v12b">1 van 2 betaald</small></span><b data-money="7325">€73,25</b></p>
+          <p class="v-row"><span><b>Pizzeria Da Vinci</b><small data-i18n="v12a">3 van 3 betaald</small></span><b data-money="5480">€54,80</b></p>
+        </div>
+        <h3 data-i18n="c12t">Alles terugvinden</h3>
+        <p data-i18n="c12d">Elke bon blijft bewaard, met de foto erbij. Zoek op restaurant of op naam.</p>
+      </article>
+
+      <article class="card span3" data-reveal>
+        <div class="card__visual tint-sky v-center">
+          <div class="v-cloud">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.4"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3" width="17" height="18" rx="2.4"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="6" width="11" height="12" rx="3.4"/><path d="M9 6l.6-3h4.8l.6 3M9 18l.6 3h4.8l.6-3"/></svg>
+          </div>
+        </div>
+        <h3 data-i18n="c13t">iCloud, zonder account</h3>
+        <p data-i18n="c13d">Je bonnen staan op al je apparaten via je eigen iCloud. Geen account, geen wachtwoord.</p>
+      </article>
+
+      <article class="card span3" data-reveal>
+        <div class="card__visual tint-peach v-share">
+          <div class="v-share__row">
+            <span class="v-share__app"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="114" fill="var(--c-mint)"/><path fill="var(--c-green)" d="M126 108Q126 96 138 96H294Q306 96 306 108V380L296 368 286 380 276 368 266 380 256 368 246 380 236 368 226 380 216 368 206 380 196 368 186 380 176 368 166 380 156 368 146 380 136 368 126 380Z"/><g fill="var(--c-green-soft)"><rect x="150" y="128" width="96" height="11" rx="5.5"/><rect x="150" y="160" width="132" height="11" rx="5.5"/><rect x="150" y="192" width="74" height="11" rx="5.5"/><rect x="150" y="224" width="112" height="11" rx="5.5"/></g><rect x="150" y="266" width="132" height="14" rx="7" fill="var(--c-mint)"/><g stroke="var(--c-mint)" stroke-width="10"><circle cx="286" cy="372" r="46" fill="var(--c-white)"/><circle cx="340" cy="372" r="46" fill="var(--c-mint-2)"/><circle cx="394" cy="372" r="46" fill="var(--c-deep)"/></g></svg><small>Splitr</small></span>
+            <span class="v-share__app v-share__app--plain"><i></i><small data-i18n="v14a">Kopieer</small></span>
+            <span class="v-share__app v-share__app--plain"><i></i><small data-i18n="v14b">Bewaar</small></span>
+          </div>
+        </div>
+        <h3 data-i18n="c14t">Bonnen uit Mail en Safari</h3>
+        <p data-i18n="c14d">Kreeg je de bon per mail? Tik op Deel, kies Splitr en de bon staat klaar om te verdelen.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="compare" aria-labelledby="cmp-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="cmp-title" data-i18n="cmpTitle">Waarom niet gewoon delen door drie?</h2>
+      <p class="lead" data-i18n="cmpLead">Omdat Sanne alleen een salade had.</p>
+    </div>
+    <div class="compare__grid">
+      <div class="compare__card compare__card--before" data-reveal>
+        <p class="compare__label" data-i18n="beforeLabel">Op een servetje</p>
+        <p class="compare__fig" data-money="2442">€24,42</p>
+        <p data-i18n="beforeText">€73,25 gedeeld door drie. Iedereen betaalt evenveel, ook wie weinig had.</p>
+      </div>
+      <div class="compare__card compare__card--after" data-reveal>
+        <p class="compare__label" data-i18n="afterLabel">Met Splitr</p>
+        <p class="compare__fig" data-money="1810">€18,10</p>
+        <p data-i18n="afterText">Haar salade, haar deel van brood en water en een eerlijk stuk fooi. Tot op de cent.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 3 · Voor en na -->
-<section class="compare container" aria-labelledby="compare-title">
-  <h2 id="compare-title" data-i18n="compareTitle">Sanne had alleen een salade</h2>
-  <div class="compare__grid">
-    <div class="compare__before" data-reveal>
-      <p class="compare__label" data-i18n="beforeLabel">Op een servetje</p>
-      <p class="compare__fig num" data-cents="2442">€24,42</p>
-      <p data-i18n="beforeText">€73,25 gedeeld door drie. Iedereen betaalt evenveel, ook wie weinig had.</p>
-    </div>
-    <div class="compare__after diecut" data-reveal style="--i: 1">
-      <p class="compare__label" data-i18n="afterLabel">Met Splitr</p>
-      <p class="compare__fig num" data-cents="1810">€18,10</p>
-      <p data-i18n="afterText">Sanne betaalt haar salade, haar deel van brood en water en een eerlijk stuk fooi. Tot op de cent.</p>
+<section class="privacy-band" id="privacy" aria-labelledby="pvb-title">
+  <div class="container">
+    <h2 id="pvb-title" data-i18n="pvbTitle">Je bon blijft van jou</h2>
+    <ul class="privacy-band__grid">
+      <li data-reveal><h3 data-i18n="pb1t">Geen account</h3><p data-i18n="pb1d">Niets aanmaken, niets onthouden. Open de app en begin.</p></li>
+      <li data-reveal><h3 data-i18n="pb2t">Geen server</h3><p data-i18n="pb2d">De bon wordt op je toestel gelezen en blijft in je eigen iCloud.</p></li>
+      <li data-reveal><h3 data-i18n="pb3t">Geen tracking</h3><p data-i18n="pb3d">Geen analyse en geen reclame, in de app en op deze site.</p></li>
+    </ul>
+    <a class="privacy-band__link" href="privacy/" data-i18n="pbLink">Lees de privacyverklaring</a>
+  </div>
+</section>
+
+<section class="faq" id="vragen" aria-labelledby="faq-title">
+  <div class="container faq__grid">
+    <h2 id="faq-title" data-i18n="faqTitle">Vragen</h2>
+    <div class="faq__list">
+      <details><summary data-i18n="q1">Maakt Splitr zelf Tikkies?</summary><p data-i18n="a1">Nee. Tikkie heeft geen koppeling voor apps als Splitr. Je maakt je Tikkie of betaalverzoek zelf en plakt de link in Splitr.</p></details>
+      <details><summary data-i18n="q2">Kost Splitr geld?</summary><p data-i18n="a2">Nee. Splitr is gratis, zonder abonnement en zonder reclame.</p></details>
+      <details><summary data-i18n="q3">Waar blijft mijn bon?</summary><p data-i18n="a3">Op je toestel en in je eigen iCloud. Splitr heeft geen server en ziet je bonnen nooit.</p></details>
+      <details><summary data-i18n="q4">Werkt Splitr in België?</summary><p data-i18n="a4">Ja. Splitr is er in het Nederlands en het Frans, en werkt met elke betaallink van je bank.</p></details>
+      <details><summary data-i18n="q5">Wat als de bon niet goed gelezen wordt?</summary><p data-i18n="a5">Je kunt elke regel aanpassen, toevoegen of verwijderen. Splitr laat zien of het totaal klopt.</p></details>
+      <details><summary data-i18n="q6">Moeten de anderen Splitr ook hebben?</summary><p data-i18n="a6">Nee. Zij krijgen gewoon een bericht met hun bedrag en je betaallink.</p></details>
+      <details><summary data-i18n="q7">Op welke apparaten werkt Splitr?</summary><p data-i18n="a7">Op iPhone en iPad met iOS 17 of nieuwer, en op Apple Watch met watchOS 10 of nieuwer.</p></details>
+      <details><summary data-i18n="q8">Wanneer komt Splitr uit?</summary><p data-i18n="a8">Binnenkort. De app ligt nu bij Apple ter controle.</p></details>
     </div>
   </div>
 </section>
 
-<!-- 4 · Feiten als uitgesneden vlakken -->
-<section class="facts container" aria-labelledby="facts-title">
-  <h2 id="facts-title" data-i18n="factsTitle">Klein, snel en van jou</h2>
-  <ul class="facts__grid">
-    <li class="fill fill--green tilt-l" data-reveal style="--i: 0"><strong data-i18n="f1">Geen account</strong><span data-i18n="f1t">Alles in je eigen iCloud.</span></li>
-    <li class="fill fill--white tilt-r" data-reveal style="--i: 1"><strong data-i18n="f2">Op je telefoon</strong><span data-i18n="f2t">De bon blijft bij jou.</span></li>
-    <li class="fill fill--mint tilt-l" data-reveal style="--i: 2"><strong data-i18n="f3">Gratis</strong><span data-i18n="f3t">Geen abonnement, geen reclame.</span></li>
-    <li class="fill fill--ink tilt-r" data-reveal style="--i: 3"><strong data-i18n="f4">Drie talen</strong><span data-i18n="f4t">Nederlands, Frans, Engels.</span></li>
-    <li class="fill fill--white tilt-l" data-reveal style="--i: 4"><strong data-i18n="f5">Apple Watch</strong><span data-i18n="f5t">Afvinken vanaf je pols.</span></li>
-    <li class="fill fill--pink tilt-r" data-reveal style="--i: 5"><strong data-i18n="f6">Widget</strong><span data-i18n="f6t">Wie moet nog betalen?</span></li>
-  </ul>
-</section>
-
-<!-- 6 · Vragen -->
-<section class="faq container" id="vragen" aria-labelledby="faq-title">
-  <h2 id="faq-title" data-i18n="faqTitle">Vragen</h2>
-  <div class="faq__list">
-    <details><summary data-i18n="q1">Maakt Splitr zelf Tikkies?</summary><p data-i18n="a1">Nee. Je maakt je Tikkie zelf en plakt de link in Splitr.</p></details>
-    <details><summary data-i18n="q3">Werkt het in België?</summary><p data-i18n="a3">Ja, in het Nederlands en het Frans.</p></details>
-    <details><summary data-i18n="q5">Op welke apparaten werkt Splitr?</summary><p data-i18n="a5">iPhone, iPad en Apple Watch.</p></details>
-    <p class="faq__more"><a href="support/" data-i18n="faqMore">Meer vragen op de supportpagina</a></p>
-  </div>
-</section>
-
-<!-- 7 · Afsluiting -->
-<section class="close" aria-labelledby="close-title">
-  <div class="container close__grid">
-    <div>
-      <h2 id="close-title" data-i18n="closeTitle">Volgende etentje? Splitr rekent.</h2>
-      <p class="soon soon--light"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><span data-i18n="soon">Binnenkort in de App Store</span></p>
-    </div>
-    <div class="widget diecut tilt-r" data-reveal data-slot="screen-widget" data-kind="product" data-alt="De Splitr-widget">
-      <div data-keep>
-        <p class="widget__label" data-i18n="p3Open">Nog te ontvangen</p>
-        <p class="widget__sum num" data-cents="4985">€49,85</p>
-        <p class="widget__row" data-i18n="widgetFrom">Van 2 personen</p>
+<section class="cta" aria-labelledby="cta-title">
+  <div class="container">
+    <div class="cta__panel">
+      <div class="cta__text">
+        <h2 id="cta-title" data-i18n="ctaTitle">Nooit meer rekenen op een servetje</h2>
+        <p class="lead" data-i18n="ctaText">Splitr komt binnenkort naar de App Store, voor iPhone, iPad en Apple Watch.</p>
+        <div class="soon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 18.5h3"/></svg><span class="soon__text"><span class="soon__small" data-i18n="soonSmall">Binnenkort in de</span><span class="soon__big">App Store</span></span></div>
       </div>
+      <div class="cta__icon" aria-hidden="true"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="114" fill="var(--c-mint)"/><path fill="var(--c-green)" d="M126 108Q126 96 138 96H294Q306 96 306 108V380L296 368 286 380 276 368 266 380 256 368 246 380 236 368 226 380 216 368 206 380 196 368 186 380 176 368 166 380 156 368 146 380 136 368 126 380Z"/><g fill="var(--c-green-soft)"><rect x="150" y="128" width="96" height="11" rx="5.5"/><rect x="150" y="160" width="132" height="11" rx="5.5"/><rect x="150" y="192" width="74" height="11" rx="5.5"/><rect x="150" y="224" width="112" height="11" rx="5.5"/></g><rect x="150" y="266" width="132" height="14" rx="7" fill="var(--c-mint)"/><g stroke="var(--c-mint)" stroke-width="10"><circle cx="286" cy="372" r="46" fill="var(--c-white)"/><circle cx="340" cy="372" r="46" fill="var(--c-mint-2)"/><circle cx="394" cy="372" r="46" fill="var(--c-deep)"/></g></svg></div>
     </div>
   </div>
 </section>
 
 </main>
-
 <footer class="footer">
-  <div class="container footer__block">
-    <p class="footer__word">Splitr</p>
-    <p class="footer__colophon" data-i18n-html="colophon">Splitr is een app van <a href="https://lrvdlinden.app">LRvdLinden</a>, gemaakt in Nederland voor Nederland en België. Lees de <a href="privacy/">privacyverklaring</a> of kijk bij <a href="support/">support</a>. Tikkie is een merk van ABN AMRO; Splitr is daar niet aan verbonden.</p>
-    <p class="footer__legal">© <span id="year">2026</span> Splitr</p>
+  <div class="container footer__grid">
+    <div class="footer__about">
+      <a class="brand" href="./"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="114" fill="var(--c-mint)"/><path fill="var(--c-green)" d="M126 108Q126 96 138 96H294Q306 96 306 108V380L296 368 286 380 276 368 266 380 256 368 246 380 236 368 226 380 216 368 206 380 196 368 186 380 176 368 166 380 156 368 146 380 136 368 126 380Z"/><g fill="var(--c-green-soft)"><rect x="150" y="128" width="96" height="11" rx="5.5"/><rect x="150" y="160" width="132" height="11" rx="5.5"/><rect x="150" y="192" width="74" height="11" rx="5.5"/><rect x="150" y="224" width="112" height="11" rx="5.5"/></g><rect x="150" y="266" width="132" height="14" rx="7" fill="var(--c-mint)"/><g stroke="var(--c-mint)" stroke-width="10"><circle cx="286" cy="372" r="46" fill="var(--c-white)"/><circle cx="340" cy="372" r="46" fill="var(--c-mint-2)"/><circle cx="394" cy="372" r="46" fill="var(--c-deep)"/></g></svg><span>Splitr</span></a>
+      <p data-i18n="ftAbout">De rekening eerlijk delen, tot op de cent. Gemaakt in Nederland, voor Nederland en België.</p>
+    </div>
+    <div>
+      <p class="footer__head" data-i18n="ftApp">App</p>
+      <ul>
+        <li><a href="#functies" data-i18n="navFeatures">Functies</a></li>
+        <li><a href="#vragen" data-i18n="navFaq">Vragen</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer__head" data-i18n="ftHelp">Hulp</p>
+      <ul>
+        <li><a href="support/" data-i18n="navSupport">Support</a></li>
+        <li><a href="privacy/" data-i18n="navPrivacy">Privacy</a></li>
+        <li><button type="button" class="linklike" data-cookie-open data-i18n="ftCookies">Cookie-instellingen</button></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer__head" data-i18n="ftMaker">Van de maker</p>
+      <ul>
+        <li><a href="https://lrvdlinden.app" data-i18n="ftMore">Meer apps van LRvdLinden</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer__legal">
+    <p>© <span data-year>2026</span> Splitr. <span data-i18n="ftLegal">Tikkie is een merk van ABN AMRO; Splitr is daar niet aan verbonden.</span></p>
   </div>
 </footer>
 
-<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
-document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+<div class="cookie" role="dialog" aria-modal="false" aria-labelledby="ck-title" hidden>
+  <p class="cookie__title" id="ck-title" data-i18n="ckTitle">Cookies op splitr.lrvdlinden.app</p>
+  <p class="cookie__text"><span data-i18n="ckText">We gebruiken geen tracking en geen advertenties. We bewaren alleen je keuze hier, zodat we het niet opnieuw vragen.</span> <a href="privacy/#cookies" data-i18n="ckMore">Meer in de privacyverklaring</a></p>
+  <div class="cookie__actions">
+    <button type="button" class="btn btn--dark" data-cookie="all" data-i18n="ckAccept">Accepteren</button>
+    <button type="button" class="btn btn--quiet" data-cookie="necessary" data-i18n="ckNecessary">Alleen noodzakelijk</button>
+  </div>
+</div>
+
+<script src="i18n.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>
