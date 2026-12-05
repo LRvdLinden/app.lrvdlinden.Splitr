@@ -1,0 +1,16 @@
+Privacyverklaring Splitr
+Laatst bijgewerkt op 5 december 2026
+
+Splitr is een app van LRvdLinden. Splitr verzamelt geen persoonsgegevens: geen account, geen eigen server, geen analyse en geen reclame.
+
+Bonnen lezen: Splitr leest de tekst van een bon op je eigen toestel, met de tekstherkenning van Apple. Foto's, scans en PDF's worden nergens naartoe gestuurd.
+
+Opslag: je bonnen, de namen die je invoert en wie betaald heeft staan in de privé-iCloud van je eigen Apple-account, zodat ze op je iPhone, iPad en Apple Watch staan. LRvdLinden kan er niet bij. Zet je iCloud voor Splitr uit, dan blijft alles alleen op je toestel.
+
+Delen en betaalverzoeken: het groepsbericht verstuur je zelf, via de app die jij kiest. Splitr maakt geen verbinding met Tikkie, bunq of je bank en logt nergens in. Na een betaalverzoek kijkt Splitr alleen óf er een link op het klembord staat; de inhoud wordt pas gelezen als je zelf op Plakken tikt.
+
+Meldingen: herinneringen zijn lokale meldingen op je eigen toestel. Er wordt niets naar anderen gestuurd.
+
+Face ID: als je de app vergrendelt, regelt iOS het ontgrendelen. Splitr krijgt geen gezichtsgegevens.
+
+Vragen: https://splitr.lrvdlinden.app/support

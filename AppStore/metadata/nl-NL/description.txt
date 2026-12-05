@@ -1,0 +1,19 @@
+Uit eten met vrienden? Splitr verdeelt de rekening eerlijk, tot op de cent. Scan de bon, tik aan wie wat had en stuur iedereen een eigen betaalverzoek.
+
+• Scan, foto of PDF: scan een papieren bon of open een foto of PDF van een online bon. Splitr leest elke regel op je telefoon zelf.
+• Tik aan wie wat had: gedeelde gerechten worden gelijk verdeeld, de fooi naar verhouding van wat ieder had.
+• Een eigen Tikkie per persoon: Splitr kopieert het bedrag en opent Tikkie of je bankapp (ING, Rabobank, ABN AMRO, bunq, KBC of Belfius). Terug in Splitr plak je de link met één tik bij de goede persoon.
+• Eén bericht voor de groep: met ieders bedrag en eigen link, te delen via WhatsApp of elke andere app.
+• Bijhouden wie betaald heeft: vink betalingen af en zie op het dashboard wat nog openstaat, over al je bonnen samen.
+• Per persoon: alle open bonnen van iemand, alles in één keer afvinken of een herinnering sturen.
+• Herinneringen: een melding op je eigen telefoon als iemand na een paar dagen nog niet betaald heeft.
+• Opruimen: bonnen verwijderen, of iemand uit één bon of uit al je bonnen halen.
+• Apple Watch en widget: zie in één oogopslag wat je nog moet ontvangen en vink af vanaf je pols.
+• Delen-extensie: deel een bon direct vanuit Mail of Safari met Splitr.
+• Gesynchroniseerd via iCloud, zonder account. Vergrendel de app als je wilt met Face ID.
+
+Privacy: Splitr verzamelt geen gegevens. Er is geen account, geen eigen server, geen reclame en geen tracking. Je bonnen staan alleen in je eigen iCloud. Splitr logt nergens in: het betaalverzoek maak je zelf in je eigen app.
+
+Splitr is gratis en gemaakt voor Nederland en België. Tikkie is een merk van ABN AMRO; Splitr is daar niet aan verbonden.
+
+Meer apps van de ontwikkelaar vind je op lrvdlinden.app.

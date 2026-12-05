@@ -1,0 +1,7 @@
+Eerste versie van Splitr.
+• Bon scannen, of een foto of PDF van een online bon toevoegen
+• Aantikken wie wat had, fooi eerlijk naar verhouding
+• Een eigen Tikkie of betaalverzoek per persoon, met ING, Rabobank, ABN AMRO, bunq, KBC of Belfius
+• Dashboard met wat nog openstaat en overzicht per persoon met herinneringen
+• Bonnen en personen verwijderen
+• Apple Watch, widget en iCloud-sync zonder account

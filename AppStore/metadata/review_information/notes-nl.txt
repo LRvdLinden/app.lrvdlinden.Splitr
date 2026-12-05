@@ -1,0 +1,31 @@
+WAT DE APP DOET
+Splitr verdeelt een restaurantrekening aan de hand van een bon. Je scant een papieren bon (of voegt een foto of PDF van een online bon toe), tikt aan wie welke regel had, voegt fooi toe en deelt één bericht met de groep met ieders bedrag en eigen betaallink. Daarna houdt Splitr bij wie betaald heeft. De app is Nederlandstalig en gemaakt voor Nederland en België.
+
+ZO TEST JE
+1. Open de app. Een kort welkomstscherm (alleen de eerste keer) legt de app uit; tik erdoorheen en vul een naam in.
+2. Tik op het dashboard op "Nieuwe bon". Kies "Bon scannen", "Uit Foto's", "Bestand of PDF" of "Handmatig invoeren".
+3. Controleer de regels en tik op "Volgende". Voeg een of twee personen toe.
+4. Tik bij "Wie had wat?" de initialen aan per regel. Kies een fooi en tik op "Volgende".
+5. Op het deelscherm heeft iedereen "Maak Tikkie": dat opent een scherm dat het bedrag kopieert; "Open Tikkie" opent Tikkie (of de App Store-pagina). Zonder Tikkie: plak een willekeurige https-link in het linkveld en tik op "Klaar". De link komt in het groepsbericht.
+6. Vink iemand af als betaald. Op het dashboard zie je "Nog te ontvangen" en "Wie moet je nog betalen"; tik op een persoon voor zijn bonnen en een herinnering.
+7. Verwijderen: veeg een bon naar links op het dashboard of in "Alle bonnen" en tik op "Verwijder", of tik op "Verwijder bon" onderaan een bon. Een persoon verwijder je via het overzicht per persoon: veeg een bon naar links en tik op "Uit bon halen", of tik onderaan op "Haal ... uit alle bonnen".
+8. Instellingen (tandwiel): betaalapp, standaard fooi, herinneringen, Face ID, weergave, links en "Meer apps van de ontwikkelaar".
+9. Apple Watch: bonnen met open bedragen; tik erop om af te vinken (via iCloud). De widget toont het open bedrag.
+
+REGIO
+Tikkie en de genoemde bankapps zijn Nederlands/Belgisch. Splitr heeft geen koppeling en logt nergens in; het kopieert alleen het bedrag en opent de app of de App Store-pagina. Splitr is niet verbonden aan ABN AMRO (Tikkie) of een bank.
+
+GEGEVENSBRONNEN
+Geen. Tekstherkenning gebeurt op het toestel (Apple Vision). Alleen iCloud (privédatabase van de gebruiker).
+
+TOESTEMMINGEN
+Camera alleen bij "Bon scannen"; foto's via de systeemkiezer; meldingen pas bij het aanzetten van een herinnering; Face ID alleen bij vergrendelen; klembord: alleen controle óf er een link staat (zonder vraag), lezen pas bij de Plak-knop.
+
+ACCOUNT
+Geen login.
+
+AANKOPEN / RECLAME
+Gratis, geen in-app aankopen, abonnementen of reclame.
+
+OVERIG
+Review-vraag hooguit wekelijks, eerst na 4 uur gebruik; kaart "Meer apps van de ontwikkelaar"; delen-extensie voor bonnen uit Mail of Safari.
