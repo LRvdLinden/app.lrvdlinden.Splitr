@@ -3,7 +3,7 @@
 **Eerlijk delen, zonder gedoe.** Scan of upload een kassabon, tik aan wie wat had en deel een kant-en-klaar bericht met je Tikkie- of betaallink. Voor Nederland en België.
 
 - App Store-naam: **Splitr: Bon delen** (onder het icoon: Splitr)
-- Versie **1.0.0 (build 3)**
+- Versie **1.0.0 (build 4)**
 - Bundle ID `app.lrvdlinden.splitr` · Team `EU3UY476T6`
 - iPhone en iPad (iOS 17+), Apple Watch (watchOS 10+), widget en delen-extensie
 - Talen: Nederlands, Engels en Frans

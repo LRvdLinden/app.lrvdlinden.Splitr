@@ -8,8 +8,18 @@ struct PersonDetailView: View {
     @Environment(\.modelContext) private var context
     @Environment(\.openURL) private var openURL
     @Query(sort: \Bill.date, order: .reverse) private var bills: [Bill]
+    @Environment(\.dismiss) private var dismiss
     @State private var trigger = 0
     @State private var copied = false
+    @State private var billToDelete: Bill?
+    @State private var removal: Removal?
+    @State private var confirmRemoveAll = false
+
+    /// Iemand uit één bon halen.
+    private struct Removal {
+        let participant: Participant
+        let bill: Bill
+    }
 
     var body: some View {
         let ledger = Ledger(bills: bills)
@@ -21,10 +31,12 @@ struct PersonDetailView: View {
             }
         }
         .sensoryFeedback(.success, trigger: trigger)
+        .confirmDeleteBill($billToDelete, context: context)
     }
 
     private func content(_ person: Ledger.Person) -> some View {
         let message = Self.reminderMessage(for: person)
+        let removalName = removal?.participant.name ?? ""
         return List {
             Section {
                 HStack(spacing: 14) {
@@ -51,6 +63,15 @@ struct PersonDetailView: View {
                 Section("Open receipts") {
                     ForEach(person.open) { entry in
                         EntryRow(entry: entry) { toggle(entry) }
+                            .swipeActions {
+                                Button(role: .destructive) { billToDelete = entry.bill } label: {
+                                    Label("Delete receipt", systemImage: "trash")
+                                }
+                                Button { removal = Removal(participant: entry.participant, bill: entry.bill) } label: {
+                                    Label("Remove from receipt", systemImage: "person.badge.minus")
+                                }
+                                .tint(.orange)
+                            }
                     }
                 }
             }
@@ -59,6 +80,15 @@ struct PersonDetailView: View {
                 Section("Paid") {
                     ForEach(person.paid) { entry in
                         EntryRow(entry: entry) { toggle(entry) }
+                            .swipeActions {
+                                Button(role: .destructive) { billToDelete = entry.bill } label: {
+                                    Label("Delete receipt", systemImage: "trash")
+                                }
+                                Button { removal = Removal(participant: entry.participant, bill: entry.bill) } label: {
+                                    Label("Remove from receipt", systemImage: "person.badge.minus")
+                                }
+                                .tint(.orange)
+                            }
                     }
                 }
             }
@@ -114,6 +144,38 @@ struct PersonDetailView: View {
                     }
                 }
             }
+
+            Section {
+                Button(role: .destructive) { confirmRemoveAll = true } label: {
+                    Label("Remove \(person.name) from all receipts", systemImage: "person.badge.minus")
+                }
+            } footer: {
+                Text("Swipe left on a receipt to delete it or to remove only this person from it.")
+            }
+        }
+        .confirmationDialog(Text("Remove \(removalName) from this receipt?"),
+                            isPresented: Binding(get: { removal != nil }, set: { if !$0 { removal = nil } }),
+                            titleVisibility: .visible) {
+            Button("Remove", role: .destructive) {
+                if let removal { Deletion.remove(removal.participant, from: removal.bill, in: context) }
+                removal = nil
+                trigger += 1
+            }
+        } message: {
+            Text("What only this person had is no longer assigned; shared lines are split among the others.")
+        }
+        .confirmationDialog(Text("Remove \(person.name) from all receipts?"),
+                            isPresented: $confirmRemoveAll, titleVisibility: .visible) {
+            Button("Remove from all receipts", role: .destructive) {
+                let entries = person.open + person.paid
+                dismiss()
+                Task { @MainActor in
+                    try? await Task.sleep(for: .milliseconds(450))
+                    for entry in entries { Deletion.remove(entry.participant, from: entry.bill, in: context) }
+                }
+            }
+        } message: {
+            Text("The receipts stay. What only this person had is no longer assigned; shared lines are split among the others.")
         }
         .navigationTitle(Text(verbatim: person.name))
         .navigationBarTitleDisplayMode(.inline)

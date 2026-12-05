@@ -18,6 +18,7 @@ struct HomeView: View {
     /// Personen die je zojuist op betaald zette: blijven even doorgestreept staan.
     @State private var justPaid: Set<String> = []
     @State private var paidTrigger = 0
+    @State private var billToDelete: Bill?
 
     var body: some View {
         @Bindable var model = model
@@ -124,6 +125,11 @@ struct HomeView: View {
             Section {
                 ForEach(bills.prefix(4)) { bill in
                     NavigationLink(value: HomeRoute.bill(bill.id)) { BillRow(bill: bill) }
+                        .swipeActions {
+                            Button(role: .destructive) { billToDelete = bill } label: {
+                                Label("Delete", systemImage: "trash")
+                            }
+                        }
                 }
                 if bills.count > 4 {
                     NavigationLink(value: HomeRoute.allBills) {
@@ -136,6 +142,7 @@ struct HomeView: View {
                 Text("Recent receipts")
             }
         }
+        .confirmDeleteBill($billToDelete, context: context)
     }
 
     private func markAllPaid(_ person: Ledger.Person) {
@@ -317,20 +324,7 @@ struct AllBillsView: View {
                 ContentUnavailableView.search(text: search)
             }
         }
-        .confirmationDialog("Delete this receipt?", isPresented: Binding(
-            get: { billToDelete != nil }, set: { if !$0 { billToDelete = nil } }), titleVisibility: .visible) {
-            Button("Delete", role: .destructive) {
-                if let bill = billToDelete {
-                    Reminders.cancelAll(for: bill)
-                    context.delete(bill)
-                    try? context.save()
-                    AppModel.refreshWidgets()
-                }
-                billToDelete = nil
-            }
-        } message: {
-            Text("The split and who has paid will be removed from all your devices.")
-        }
+        .confirmDeleteBill($billToDelete, context: context)
     }
 
     @ViewBuilder

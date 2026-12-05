@@ -2,6 +2,18 @@
 # Plurals: sleutel → {"en": (one, other), "nl": (one, other), "fr": (one, other)}.
 
 T = {
+    'Delete receipt': ('Verwijder bon', 'Supprimer le ticket'),
+    'Remove from receipt': ('Uit bon halen', 'Retirer du ticket'),
+    'Remove %@ from all receipts': ('Haal %@ uit alle bonnen', 'Retirer %@ de tous les tickets'),
+    'Swipe left on a receipt to delete it or to remove only this person from it.': ('Veeg een bon naar links om hem te verwijderen of om alleen deze persoon eruit te halen.', 'Balayez un ticket vers la gauche pour le supprimer ou pour en retirer seulement cette personne.'),
+    'Remove %@ from this receipt?': ('%@ uit deze bon halen?', 'Retirer %@ de ce ticket ?'),
+    'Remove': ('Haal eruit', 'Retirer'),
+    'What only this person had is no longer assigned; shared lines are split among the others.': ('Wat alleen deze persoon had, staat weer op niet toegewezen; gedeelde regels worden over de anderen verdeeld.', 'Ce que seule cette personne a pris n’est plus attribué ; les lignes partagées sont réparties entre les autres.'),
+    'Remove %@ from all receipts?': ('%@ uit alle bonnen halen?', 'Retirer %@ de tous les tickets ?'),
+    'Remove from all receipts': ('Uit alle bonnen halen', 'Retirer de tous les tickets'),
+    'The receipts stay. What only this person had is no longer assigned; shared lines are split among the others.': ('De bonnen blijven bestaan. Wat alleen deze persoon had, staat weer op niet toegewezen; gedeelde regels worden over de anderen verdeeld.', 'Les tickets restent. Ce que seule cette personne a pris n’est plus attribué ; les lignes partagées sont réparties entre les autres.'),
+    'Delete receipts and people': ('Bonnen en personen verwijderen', 'Supprimer tickets et personnes'),
+    'Swipe a receipt to delete it, delete it from its detail screen, or remove someone from one or all receipts.': ('Veeg een bon weg, verwijder hem vanuit de bon zelf, of haal iemand uit één of alle bonnen.', 'Balayez un ticket pour le supprimer, supprimez-le depuis son écran, ou retirez quelqu’un d’un ou de tous les tickets.'),
     'Payment app': ('Betaalapp', 'App de paiement'),
     'Own link per person': ('Eigen link per persoon', 'Un lien par personne'),
     'So you can see who has paid': ('Zo zie je wie al betaald heeft', 'Pour voir qui a déjà payé'),

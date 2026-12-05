@@ -1313,6 +1313,50 @@
         }
       }
     },
+    "Delete receipt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete receipt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder bon"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer le ticket"
+          }
+        }
+      }
+    },
+    "Delete receipts and people" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete receipts and people"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bonnen en personen verwijderen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer tickets et personnes"
+          }
+        }
+      }
+    },
     "Delete this receipt?" : {
       "localizations" : {
         "en" : {
@@ -3665,6 +3709,138 @@
         }
       }
     },
+    "Remove" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haal eruit"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retirer"
+          }
+        }
+      }
+    },
+    "Remove %@ from all receipts" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove %@ from all receipts"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haal %@ uit alle bonnen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retirer %@ de tous les tickets"
+          }
+        }
+      }
+    },
+    "Remove %@ from all receipts?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove %@ from all receipts?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ uit alle bonnen halen?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retirer %@ de tous les tickets ?"
+          }
+        }
+      }
+    },
+    "Remove %@ from this receipt?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove %@ from this receipt?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ uit deze bon halen?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retirer %@ de ce ticket ?"
+          }
+        }
+      }
+    },
+    "Remove from all receipts" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove from all receipts"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uit alle bonnen halen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retirer de tous les tickets"
+          }
+        }
+      }
+    },
+    "Remove from receipt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove from receipt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uit bon halen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retirer du ticket"
+          }
+        }
+      }
+    },
     "Remove link" : {
       "localizations" : {
         "en" : {
@@ -4413,6 +4589,28 @@
         }
       }
     },
+    "Swipe a receipt to delete it, delete it from its detail screen, or remove someone from one or all receipts." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Swipe a receipt to delete it, delete it from its detail screen, or remove someone from one or all receipts."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veeg een bon weg, verwijder hem vanuit de bon zelf, of haal iemand uit één of alle bonnen."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Balayez un ticket pour le supprimer, supprimez-le depuis son écran, ou retirez quelqu’un d’un ou de tous les tickets."
+          }
+        }
+      }
+    },
     "Swipe left on a line to delete it. Prices include VAT, just like on the receipt." : {
       "localizations" : {
         "en" : {
@@ -4431,6 +4629,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Balayez une ligne vers la gauche pour la supprimer. Les prix sont TVA comprise, comme sur le ticket."
+          }
+        }
+      }
+    },
+    "Swipe left on a receipt to delete it or to remove only this person from it." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Swipe left on a receipt to delete it or to remove only this person from it."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veeg een bon naar links om hem te verwijderen of om alleen deze persoon eruit te halen."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Balayez un ticket vers la gauche pour le supprimer ou pour en retirer seulement cette personne."
           }
         }
       }
@@ -4629,6 +4849,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Le ticket est lu uniquement sur votre téléphone."
+          }
+        }
+      }
+    },
+    "The receipts stay. What only this person had is no longer assigned; shared lines are split among the others." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The receipts stay. What only this person had is no longer assigned; shared lines are split among the others."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De bonnen blijven bestaan. Wat alleen deze persoon had, staat weer op niet toegewezen; gedeelde regels worden over de anderen verdeeld."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les tickets restent. Ce que seule cette personne a pris n’est plus attribué ; les lignes partagées sont réparties entre les autres."
           }
         }
       }
@@ -5113,6 +5355,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "En attente de paiement"
+          }
+        }
+      }
+    },
+    "What only this person had is no longer assigned; shared lines are split among the others." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What only this person had is no longer assigned; shared lines are split among the others."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wat alleen deze persoon had, staat weer op niet toegewezen; gedeelde regels worden over de anderen verdeeld."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce que seule cette personne a pris n’est plus attribué ; les lignes partagées sont réparties entre les autres."
           }
         }
       }

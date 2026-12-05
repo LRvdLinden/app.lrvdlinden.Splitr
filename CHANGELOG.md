@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0 (build 4)
+
+- Bonnen verwijderen: veeg in het dashboard of in Alle bonnen, of tik op Verwijder bon onderaan een bon
+- Personen verwijderen: haal iemand uit één bon of uit alle bonnen via het overzicht per persoon
+- Wat alleen die persoon had, staat weer op niet toegewezen; gedeelde regels worden over de anderen verdeeld
+
 ## 1.0.0 (build 3)
 
 - Betaalverzoek per persoon: iedereen krijgt een eigen Tikkie- of betaallink, zo zie je wie betaald heeft

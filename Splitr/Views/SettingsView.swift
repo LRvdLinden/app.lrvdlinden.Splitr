@@ -156,6 +156,8 @@ struct WhatsNewView: View {
     }
 
     private let items: [(String, LocalizedStringKey, LocalizedStringKey)] = [
+        ("trash", "Delete receipts and people",
+         "Swipe a receipt to delete it, delete it from its detail screen, or remove someone from one or all receipts."),
         ("link", "A payment link per person",
          "Make a Tikkie or bank request for each person. Splitr copies the amount, recognises the link when you come back and puts everyone's own link in the message."),
         ("chart.pie.fill", "Dashboard",

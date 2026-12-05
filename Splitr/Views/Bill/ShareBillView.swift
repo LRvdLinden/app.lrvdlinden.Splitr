@@ -20,6 +20,8 @@ struct ShareBillView: View {
     @State private var paidTrigger = 0
     @State private var showReceipt = false
     @State private var permissionDenied = false
+    @State private var confirmDelete = false
+    @Environment(\.dismiss) private var dismiss
 
     var body: some View {
         let shares = bill.shares
@@ -183,6 +185,11 @@ struct ShareBillView: View {
                         }
                     }
                 }
+                Section {
+                    Button(role: .destructive) { confirmDelete = true } label: {
+                        Label("Delete receipt", systemImage: "trash")
+                    }
+                }
             }
         }
         .navigationTitle(isNew ? Text("Share") : Text(verbatim: bill.displayTitle))
@@ -204,6 +211,18 @@ struct ShareBillView: View {
             }
         }
         .sheet(isPresented: $showReceipt) { ReceiptImageView(data: bill.receiptImage) }
+        .confirmationDialog("Delete this receipt?", isPresented: $confirmDelete, titleVisibility: .visible) {
+            Button("Delete", role: .destructive) {
+                let target = bill
+                dismiss()
+                Task { @MainActor in
+                    try? await Task.sleep(for: .milliseconds(450))
+                    Deletion.delete(target, in: context)
+                }
+            }
+        } message: {
+            Text("The split and who has paid will be removed from all your devices.")
+        }
         .alert("Notifications are off", isPresented: $permissionDenied) {
             Button("Open Settings") {
                 if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
