@@ -1,0 +1,827 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06F21CCDA87468AFFE0AAAF4 = {
+			isa = PBXBuildFile;
+			fileRef = 999EDB28DDD55B09D8F75182;
+			settings = {
+				ATTRIBUTES = (
+					RemoveHeadersOnCopy,
+				);
+			};
+		};
+		30EA4A4431AEB1E676347496 = {
+			isa = PBXBuildFile;
+			fileRef = 4D6C2DE677FF6C998C75E5D7;
+			settings = {
+				ATTRIBUTES = (
+					RemoveHeadersOnCopy,
+				);
+			};
+		};
+		919315E07862EFB4F82F9018 = {
+			isa = PBXBuildFile;
+			fileRef = FE5F4714ACA6631B04272214;
+			settings = {
+				ATTRIBUTES = (
+					RemoveHeadersOnCopy,
+				);
+			};
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0A1F62E6D25656FFAB80ABCC = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595;
+			proxyType = 1;
+			remoteGlobalIDString = 6FC1E757CC4F173F4C081988;
+			remoteInfo = SplitrShare;
+		};
+		256899DDB19404C86243F13D = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595;
+			proxyType = 1;
+			remoteGlobalIDString = 99805DC2A87AECBF8C842FEB;
+			remoteInfo = SplitrWidget;
+		};
+		6C08C93DD7DD2F1F291D7EBA = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595;
+			proxyType = 1;
+			remoteGlobalIDString = 6DD657DB870FB85E34A02F86;
+			remoteInfo = SplitrWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		0DDDD3E083AC560CEFE0B634 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				919315E07862EFB4F82F9018,
+				30EA4A4431AEB1E676347496,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		19725F7646762403ACACE5DB = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				06F21CCDA87468AFFE0AAAF4,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		4D6C2DE677FF6C998C75E5D7 = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = SplitrShare.appex;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		88013E5D8C4A34B38700CE0E = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = Splitr.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		999EDB28DDD55B09D8F75182 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = SplitrWatch.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		FE5F4714ACA6631B04272214 = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = SplitrWidget.appex;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		29E288749F01E53BB4372E2B = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Config;
+			sourceTree = "<group>";
+		};
+		85814CCA27FA43CF5DA0F6E2 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Splitr;
+			sourceTree = "<group>";
+		};
+		A73946754DD238EDD3098A3C = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		C88A7230419C4411712E6A8D = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SplitrWatch;
+			sourceTree = "<group>";
+		};
+		CEE0FA14B36080D1B74AC8E8 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SplitrShare;
+			sourceTree = "<group>";
+		};
+		ED98E46D851AF96B824850CC = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SplitrWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		06CDC3AC4FDE4523A4F7F708 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		66439ED97EA77B2F4EC60CD7 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC74A0EF3AC97110645586BF = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FC69654B31D7647A000F0EA7 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		030FAB0BF515D8A1DD9EE580 = {
+			isa = PBXGroup;
+			children = (
+				85814CCA27FA43CF5DA0F6E2,
+				A73946754DD238EDD3098A3C,
+				C88A7230419C4411712E6A8D,
+				ED98E46D851AF96B824850CC,
+				CEE0FA14B36080D1B74AC8E8,
+				29E288749F01E53BB4372E2B,
+				3D212AB93C3845BEB697015C,
+			);
+			sourceTree = "<group>";
+		};
+		3D212AB93C3845BEB697015C = {
+			isa = PBXGroup;
+			children = (
+				88013E5D8C4A34B38700CE0E,
+				999EDB28DDD55B09D8F75182,
+				FE5F4714ACA6631B04272214,
+				4D6C2DE677FF6C998C75E5D7,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		04618750DEE8A4D2DA298A71 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF74C201EA4463ACC15E34FA;
+			buildPhases = (
+				8754C944B8CF7BF51F1DDFAF,
+				06CDC3AC4FDE4523A4F7F708,
+				C5FE05B7428109D741060667,
+				0DDDD3E083AC560CEFE0B634,
+				19725F7646762403ACACE5DB,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				442DF6AD1419801AF1CA1458,
+				E096D1E531370C8787A5F51A,
+				91D9EE9F4F9FF1833EE79018,
+			);
+			fileSystemSynchronizedGroups = (
+				85814CCA27FA43CF5DA0F6E2,
+				A73946754DD238EDD3098A3C,
+			);
+			name = Splitr;
+			packageProductDependencies = (
+			);
+			productName = Splitr;
+			productReference = 88013E5D8C4A34B38700CE0E;
+			productType = "com.apple.product-type.application";
+		};
+		6DD657DB870FB85E34A02F86 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 87765C44CF47A8BFD2B3787E;
+			buildPhases = (
+				D57FD4EE0673C7287FCACD81,
+				BC74A0EF3AC97110645586BF,
+				246BECC7528CF00F3CF378DC,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C88A7230419C4411712E6A8D,
+				A73946754DD238EDD3098A3C,
+			);
+			name = SplitrWatch;
+			packageProductDependencies = (
+			);
+			productName = SplitrWatch;
+			productReference = 999EDB28DDD55B09D8F75182;
+			productType = "com.apple.product-type.application";
+		};
+		6FC1E757CC4F173F4C081988 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A809DBB1CE68F464476F8E6B;
+			buildPhases = (
+				70A5B2A8C4E12180A4B0BEF3,
+				66439ED97EA77B2F4EC60CD7,
+				03AD4B726702B8C373CBB928,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CEE0FA14B36080D1B74AC8E8,
+				A73946754DD238EDD3098A3C,
+			);
+			name = SplitrShare;
+			packageProductDependencies = (
+			);
+			productName = SplitrShare;
+			productReference = 4D6C2DE677FF6C998C75E5D7;
+			productType = "com.apple.product-type.app-extension";
+		};
+		99805DC2A87AECBF8C842FEB = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 01DD37415C10461B61A0AD9E;
+			buildPhases = (
+				40CAA83E01A95E4247060EA9,
+				FC69654B31D7647A000F0EA7,
+				8C90D178CF28B533F94088C2,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				ED98E46D851AF96B824850CC,
+				A73946754DD238EDD3098A3C,
+			);
+			name = SplitrWidget;
+			packageProductDependencies = (
+			);
+			productName = SplitrWidget;
+			productReference = FE5F4714ACA6631B04272214;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					6DD657DB870FB85E34A02F86 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					99805DC2A87AECBF8C842FEB = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					6FC1E757CC4F173F4C081988 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					04618750DEE8A4D2DA298A71 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 85EC2B0283C25A3A04D8E304;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				nl,
+				fr,
+				Base,
+			);
+			mainGroup = 030FAB0BF515D8A1DD9EE580;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3D212AB93C3845BEB697015C;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				04618750DEE8A4D2DA298A71,
+				6DD657DB870FB85E34A02F86,
+				99805DC2A87AECBF8C842FEB,
+				6FC1E757CC4F173F4C081988,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		03AD4B726702B8C373CBB928 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		246BECC7528CF00F3CF378DC = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C90D178CF28B533F94088C2 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C5FE05B7428109D741060667 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		40CAA83E01A95E4247060EA9 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70A5B2A8C4E12180A4B0BEF3 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8754C944B8CF7BF51F1DDFAF = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D57FD4EE0673C7287FCACD81 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		442DF6AD1419801AF1CA1458 = {
+			isa = PBXTargetDependency;
+			target = 6DD657DB870FB85E34A02F86;
+			targetProxy = 6C08C93DD7DD2F1F291D7EBA;
+		};
+		91D9EE9F4F9FF1833EE79018 = {
+			isa = PBXTargetDependency;
+			target = 6FC1E757CC4F173F4C081988;
+			targetProxy = 0A1F62E6D25656FFAB80ABCC;
+		};
+		E096D1E531370C8787A5F51A = {
+			isa = PBXTargetDependency;
+			target = 99805DC2A87AECBF8C842FEB;
+			targetProxy = 256899DDB19404C86243F13D;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		11F9228387257734ECB5D355 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = EU3UY476T6;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Splitr;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				ENABLE_PREVIEWS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.splitr;
+				INFOPLIST_FILE = "Config/Splitr-Info.plist";
+				CODE_SIGN_ENTITLEMENTS = Config/Splitr.entitlements;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Splitr uses the camera to scan your receipt.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Splitr uses Face ID to lock the app.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			name = Debug;
+		};
+		20A710DE6450944B1EC6A9DA = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		284C2E6221BD28CF2C63CA0B = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = EU3UY476T6;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Splitr;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				ENABLE_PREVIEWS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.splitr.widget;
+				INFOPLIST_FILE = "Config/SplitrWidget-Info.plist";
+				CODE_SIGN_ENTITLEMENTS = Config/SplitrWidget.entitlements;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+			};
+			name = Release;
+		};
+		37380665841F873816566D54 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = EU3UY476T6;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Splitr;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				ENABLE_PREVIEWS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SDKROOT = watchos;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				SKIP_INSTALL = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.splitr.watchkitapp;
+				INFOPLIST_FILE = "Config/SplitrWatch-Info.plist";
+				CODE_SIGN_ENTITLEMENTS = Config/SplitrWatch.entitlements;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = app.lrvdlinden.splitr;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			name = Release;
+		};
+		987687194C31617DEE411584 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = EU3UY476T6;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Splitr;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				ENABLE_PREVIEWS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.splitr.share;
+				INFOPLIST_FILE = "Config/SplitrShare-Info.plist";
+				CODE_SIGN_ENTITLEMENTS = Config/SplitrShare.entitlements;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+			};
+			name = Debug;
+		};
+		A37717D86CA5D1DF3BAB6069 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = EU3UY476T6;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Splitr;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				ENABLE_PREVIEWS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.splitr.share;
+				INFOPLIST_FILE = "Config/SplitrShare-Info.plist";
+				CODE_SIGN_ENTITLEMENTS = Config/SplitrShare.entitlements;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+			};
+			name = Release;
+		};
+		A60D96EB89FD9DAAF221526B = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = EU3UY476T6;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Splitr;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				ENABLE_PREVIEWS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SDKROOT = watchos;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				SKIP_INSTALL = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.splitr.watchkitapp;
+				INFOPLIST_FILE = "Config/SplitrWatch-Info.plist";
+				CODE_SIGN_ENTITLEMENTS = Config/SplitrWatch.entitlements;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = app.lrvdlinden.splitr;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			name = Debug;
+		};
+		D4B8AD94C4D6A6A1758F7945 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E5833419BFC430D753393CBC = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = EU3UY476T6;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Splitr;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				ENABLE_PREVIEWS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.splitr;
+				INFOPLIST_FILE = "Config/Splitr-Info.plist";
+				CODE_SIGN_ENTITLEMENTS = Config/Splitr.entitlements;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Splitr uses the camera to scan your receipt.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Splitr uses Face ID to lock the app.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			name = Release;
+		};
+		ED625DD436F14E77D5D73E7F = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = EU3UY476T6;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Splitr;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				ENABLE_PREVIEWS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.splitr.widget;
+				INFOPLIST_FILE = "Config/SplitrWidget-Info.plist";
+				CODE_SIGN_ENTITLEMENTS = Config/SplitrWidget.entitlements;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		01DD37415C10461B61A0AD9E = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED625DD436F14E77D5D73E7F,
+				284C2E6221BD28CF2C63CA0B,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		85EC2B0283C25A3A04D8E304 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20A710DE6450944B1EC6A9DA,
+				D4B8AD94C4D6A6A1758F7945,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		87765C44CF47A8BFD2B3787E = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A60D96EB89FD9DAAF221526B,
+				37380665841F873816566D54,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A809DBB1CE68F464476F8E6B = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				987687194C31617DEE411584,
+				A37717D86CA5D1DF3BAB6069,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF74C201EA4463ACC15E34FA = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				11F9228387257734ECB5D355,
+				E5833419BFC430D753393CBC,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595;
+}
