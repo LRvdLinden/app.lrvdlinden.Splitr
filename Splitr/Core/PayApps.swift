@@ -121,9 +121,10 @@ final class PaymentRequestTracker {
         guard pendingID != nil else { return }
         let board = UIPasteboard.general
         guard board.changeCount != changeCount else { return }
-        board.detectPatterns(for: [.probableWebURL]) { [weak self] result in
-            let found = (try? result.get())?.contains(.probableWebURL) ?? false
-            DispatchQueue.main.async { self?.linkReady = found }
+        Task { @MainActor [weak self] in
+            let key: PartialKeyPath<UIPasteboard.DetectedValues> = \.probableWebURL
+            let found = (try? await board.detectedPatterns(for: [key]))?.contains(key) ?? false
+            self?.linkReady = found
         }
     }
 }
