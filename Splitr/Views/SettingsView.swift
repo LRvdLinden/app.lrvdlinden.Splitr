@@ -5,6 +5,8 @@ struct SettingsView: View {
     @Environment(\.dismiss) private var dismiss
     @AppStorage(SettingsKey.myName) private var myName = ""
     @AppStorage(SettingsKey.payLink) private var payLink = ""
+    @AppStorage(SettingsKey.payApp) private var payApp = PayApp.tikkie.rawValue
+    @AppStorage(SettingsKey.perPersonLinks) private var perPersonLinks = true
     @AppStorage(SettingsKey.defaultTip) private var defaultTip = 0
     @AppStorage(SettingsKey.reminderDays) private var reminderDays = 3
     @AppStorage(SettingsKey.faceID) private var faceID = false
@@ -27,6 +29,31 @@ struct SettingsView: View {
                     Text("You")
                 } footer: {
                     Text("Your name appears in the message to your group. A reusable payment link (for example from your bank) is filled in for every new receipt.")
+                }
+
+                Section {
+                    Picker(selection: $payApp) {
+                        ForEach(PayApp.allCases) { app in
+                            VStack(alignment: .leading) {
+                                Text(verbatim: app.name)
+                                Text(app.subtitle).font(.caption).foregroundStyle(.secondary)
+                            }
+                            .tag(app.rawValue)
+                        }
+                    } label: {
+                        Text("Payment app")
+                    }
+                    .pickerStyle(.navigationLink)
+                    Toggle(isOn: $perPersonLinks) {
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("Own link per person")
+                            Text("So you can see who has paid").font(.caption).foregroundStyle(.secondary)
+                        }
+                    }
+                } header: {
+                    Text("Payment requests")
+                } footer: {
+                    Text("Splitr only opens the app and copies the amount. You make the request yourself; Splitr does not log in anywhere.")
                 }
 
                 Section {
@@ -129,6 +156,8 @@ struct WhatsNewView: View {
     }
 
     private let items: [(String, LocalizedStringKey, LocalizedStringKey)] = [
+        ("link", "A payment link per person",
+         "Make a Tikkie or bank request for each person. Splitr copies the amount, recognises the link when you come back and puts everyone's own link in the message."),
         ("chart.pie.fill", "Dashboard",
          "See at a glance what is still open, what you have received and who still has to pay you, across all receipts."),
         ("person.crop.circle.badge.checkmark", "Per person",

@@ -1,6 +1,28 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "%@ (paid)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (paid)"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (betaald)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (payé)"
+          }
+        }
+      }
+    },
     "%@ food and drinks + %@ tip · you paid" : {
       "localizations" : {
         "en" : {
@@ -389,6 +411,28 @@
         }
       }
     },
+    "A payment link per person" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A payment link per person"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Een betaallink per persoon"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un lien de paiement par personne"
+          }
+        }
+      }
+    },
     "A ready-made message with your Tikkie or payment link for WhatsApp or any other app." : {
       "localizations" : {
         "en" : {
@@ -407,6 +451,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Un message tout prêt avec votre lien Tikkie ou de paiement pour WhatsApp ou toute autre app."
+          }
+        }
+      }
+    },
+    "ABN AMRO" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ABN AMRO"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ABN AMRO"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ABN AMRO"
           }
         }
       }
@@ -719,6 +785,28 @@
         }
       }
     },
+    "Amount copied" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Amount copied"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bedrag gekopieerd"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Montant copié"
+          }
+        }
+      }
+    },
     "Amount paid" : {
       "localizations" : {
         "en" : {
@@ -785,6 +873,72 @@
         }
       }
     },
+    "Belfius" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belfius"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belfius"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belfius"
+          }
+        }
+      }
+    },
+    "Belgium, payment request in Belfius Mobile" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belgium, payment request in Belfius Mobile"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "België, betaalverzoek in Belfius Mobile"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belgique, demande de paiement dans Belfius Mobile"
+          }
+        }
+      }
+    },
+    "Belgium, payment request in KBC Mobile" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belgium, payment request in KBC Mobile"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "België, betaalverzoek in KBC Mobile"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belgique, demande de paiement dans KBC Mobile"
+          }
+        }
+      }
+    },
     "Cancel" : {
       "localizations" : {
         "en" : {
@@ -807,6 +961,28 @@
         }
       }
     },
+    "Change" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wijzig"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifier"
+          }
+        }
+      }
+    },
     "Check the lines" : {
       "localizations" : {
         "en" : {
@@ -825,6 +1001,50 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vérifier les lignes"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sluit"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fermer"
+          }
+        }
+      }
+    },
+    "Come back to Splitr" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Come back to Splitr"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kom terug naar Splitr"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revenez dans Splitr"
           }
         }
       }
@@ -873,6 +1093,28 @@
         }
       }
     },
+    "Copy the link of the request" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy the link of the request"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopieer de link van het verzoek"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiez le lien de la demande"
+          }
+        }
+      }
+    },
     "Could not read the receipt" : {
       "localizations" : {
         "en" : {
@@ -917,24 +1159,24 @@
         }
       }
     },
-    "Create a payment request in Tikkie or your banking app and paste the link here; Splitr adds it to the message. When you open Tikkie, the amounts per person are copied for you." : {
+    "Create a payment request in Tikkie or your banking app and paste the link here; Splitr adds it to the message. When you open the app, the amounts per person are copied for you." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Create a payment request in Tikkie or your banking app and paste the link here; Splitr adds it to the message. When you open Tikkie, the amounts per person are copied for you."
+            "value" : "Create a payment request in Tikkie or your banking app and paste the link here; Splitr adds it to the message. When you open the app, the amounts per person are copied for you."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Maak een betaalverzoek in Tikkie of je bank-app en plak de link hier; Splitr zet hem in het bericht. Als je Tikkie opent, worden de bedragen per persoon voor je gekopieerd."
+            "value" : "Maak een betaalverzoek in Tikkie of je bank-app en plak de link hier; Splitr zet hem in het bericht. Als je de app opent, worden de bedragen per persoon voor je gekopieerd."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Créez une demande de paiement dans Tikkie ou votre app bancaire et collez le lien ici ; Splitr l’ajoute au message. En ouvrant Tikkie, les montants par personne sont copiés pour vous."
+            "value" : "Créez une demande de paiement dans Tikkie ou votre app bancaire et collez le lien ici ; Splitr l’ajoute au message. En ouvrant l’app, les montants par personne sont copiés pour vous."
           }
         }
       }
@@ -1137,6 +1379,28 @@
         }
       }
     },
+    "Do not send it to %@ yourself; Splitr puts it in the message." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do not send it to %@ yourself; Splitr puts it in the message."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stuur hem niet zelf naar %@; Splitr zet hem in het bericht."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne l’envoyez pas vous-même à %@ ; Splitr l’ajoute au message."
+          }
+        }
+      }
+    },
     "Done" : {
       "localizations" : {
         "en" : {
@@ -1269,6 +1533,28 @@
         }
       }
     },
+    "Everyone gets their own link, so you can see who has paid. Splitr copies the amount and opens %@; you make the request yourself." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Everyone gets their own link, so you can see who has paid. Splitr copies the amount and opens %@; you make the request yourself."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Iedereen krijgt een eigen link, zo zie je wie betaald heeft. Splitr kopieert het bedrag en opent %@; het verzoek maak je zelf."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chacun reçoit son propre lien, pour voir qui a payé. Splitr copie le montant et ouvre %@ ; vous créez la demande vous-même."
+          }
+        }
+      }
+    },
     "Everyone has paid" : {
       "localizations" : {
         "en" : {
@@ -1379,6 +1665,28 @@
         }
       }
     },
+    "For %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voor %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pour %@"
+          }
+        }
+      }
+    },
     "For example Sam" : {
       "localizations" : {
         "en" : {
@@ -1397,6 +1705,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Par exemple Sam"
+          }
+        }
+      }
+    },
+    "For example Wero or your own payment link" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For example Wero or your own payment link"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bijvoorbeeld Wero of je eigen betaallink"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Par exemple Wero ou votre propre lien de paiement"
           }
         }
       }
@@ -1597,6 +1927,50 @@
         }
       }
     },
+    "ING" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ING"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ING"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ING"
+          }
+        }
+      }
+    },
+    "KBC" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KBC"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KBC"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KBC"
+          }
+        }
+      }
+    },
     "Keep track of who paid" : {
       "localizations" : {
         "en" : {
@@ -1685,6 +2059,50 @@
         }
       }
     },
+    "Link" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lien"
+          }
+        }
+      }
+    },
+    "Link on the clipboard" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link on the clipboard"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link op het klembord"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lien dans le presse-papiers"
+          }
+        }
+      }
+    },
     "Lock with Face ID" : {
       "localizations" : {
         "en" : {
@@ -1769,6 +2187,72 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Verrouiller avec le code"
+          }
+        }
+      }
+    },
+    "Make Tikkie" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Make Tikkie"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maak Tikkie"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créer un Tikkie"
+          }
+        }
+      }
+    },
+    "Make a Tikkie or bank request for each person. Splitr copies the amount, recognises the link when you come back and puts everyone's own link in the message." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Make a Tikkie or bank request for each person. Splitr copies the amount, recognises the link when you come back and puts everyone's own link in the message."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maak per persoon een Tikkie of betaalverzoek. Splitr kopieert het bedrag, herkent de link als je terugkomt en zet ieders eigen link in het bericht."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez une demande Tikkie ou bancaire par personne. Splitr copie le montant, reconnaît le lien à votre retour et met le lien de chacun dans le message."
+          }
+        }
+      }
+    },
+    "Make a payment request in your own app for this amount, copy the link and paste it below." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Make a payment request in your own app for this amount, copy the link and paste it below."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maak in je eigen app een betaalverzoek voor dit bedrag, kopieer de link en plak hem hieronder."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez une demande de paiement de ce montant dans votre app, copiez le lien et collez-le ci-dessous."
           }
         }
       }
@@ -1927,6 +2411,28 @@
         }
       }
     },
+    "Netherlands, works with every bank" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Netherlands, works with every bank"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nederland, werkt met elke bank"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pays-Bas, fonctionne avec toutes les banques"
+          }
+        }
+      }
+    },
     "New receipt" : {
       "localizations" : {
         "en" : {
@@ -1989,6 +2495,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aucun brouillon"
+          }
+        }
+      }
+    },
+    "No link yet" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No link yet"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nog geen link"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas encore de lien"
           }
         }
       }
@@ -2213,6 +2741,50 @@
         }
       }
     },
+    "One link for everyone (optional)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One link for everyone (optional)"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eén link voor iedereen (optioneel)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un lien pour tous (facultatif)"
+          }
+        }
+      }
+    },
+    "Open %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir %@"
+          }
+        }
+      }
+    },
     "Open Settings" : {
       "localizations" : {
         "en" : {
@@ -2253,28 +2825,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ouvrez Splitr pour le partager avec votre groupe."
-          }
-        }
-      }
-    },
-    "Open Tikkie" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open Tikkie"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open Tikkie"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvrir Tikkie"
           }
         }
       }
@@ -2341,6 +2891,72 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Facultatif"
+          }
+        }
+      }
+    },
+    "Other app or link" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Other app or link"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Andere app of link"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autre app ou lien"
+          }
+        }
+      }
+    },
+    "Other person" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Other person"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Andere persoon"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autre personne"
+          }
+        }
+      }
+    },
+    "Own link per person" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Own link per person"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigen link per persoon"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un lien par personne"
           }
         }
       }
@@ -2433,6 +3049,50 @@
         }
       }
     },
+    "Paste places the link with the chosen person. iOS does not ask for permission with this button." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste places the link with the chosen person. iOS does not ask for permission with this button."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plakken zet de link bij de gekozen persoon. Met deze knop vraagt iOS geen toestemming."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coller associe le lien à la personne choisie. Avec ce bouton, iOS ne demande pas d’autorisation."
+          }
+        }
+      }
+    },
+    "Paste the amount; copy the description below if you like." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste the amount; copy the description below if you like."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plak het bedrag; kopieer eventueel de omschrijving hieronder."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collez le montant ; copiez la description ci-dessous si vous le souhaitez."
+          }
+        }
+      }
+    },
     "Paste your Tikkie or payment link" : {
       "localizations" : {
         "en" : {
@@ -2455,6 +3115,28 @@
         }
       }
     },
+    "Payment app" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Payment app"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaalapp"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App de paiement"
+          }
+        }
+      }
+    },
     "Payment link" : {
       "localizations" : {
         "en" : {
@@ -2473,6 +3155,182 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Lien de paiement"
+          }
+        }
+      }
+    },
+    "Payment link for %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Payment link for %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaallink voor %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lien de paiement pour %@"
+          }
+        }
+      }
+    },
+    "Payment request" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Payment request"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaalverzoek"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demande de paiement"
+          }
+        }
+      }
+    },
+    "Payment request in the ABN AMRO app" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Payment request in the ABN AMRO app"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaalverzoek in de ABN AMRO-app"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demande de paiement dans l’app ABN AMRO"
+          }
+        }
+      }
+    },
+    "Payment request in the ING app" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Payment request in the ING app"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaalverzoek in de ING-app"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demande de paiement dans l’app ING"
+          }
+        }
+      }
+    },
+    "Payment request in the Rabo App" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Payment request in the Rabo App"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaalverzoek in de Rabo App"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demande de paiement dans la Rabo App"
+          }
+        }
+      }
+    },
+    "Payment request in the bunq app" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Payment request in the bunq app"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaalverzoek in de bunq-app"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demande de paiement dans l’app bunq"
+          }
+        }
+      }
+    },
+    "Payment request per person" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Payment request per person"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaalverzoek per persoon"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demande de paiement par personne"
+          }
+        }
+      }
+    },
+    "Payment requests" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Payment requests"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaalverzoeken"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandes de paiement"
           }
         }
       }
@@ -2583,6 +3441,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Politique de confidentialité"
+          }
+        }
+      }
+    },
+    "Rabobank" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rabobank"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rabobank"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rabobank"
           }
         }
       }
@@ -2781,6 +3661,50 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Rappel pour %@"
+          }
+        }
+      }
+    },
+    "Remove link" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove link"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder link"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer le lien"
+          }
+        }
+      }
+    },
+    "Request" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Request"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verzoek"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demande"
           }
         }
       }
@@ -3291,6 +4215,28 @@
         }
       }
     },
+    "So you can see who has paid" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "So you can see who has paid"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zo zie je wie al betaald heeft"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pour voir qui a déjà payé"
+          }
+        }
+      }
+    },
     "Split" : {
       "localizations" : {
         "en" : {
@@ -3353,6 +4299,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Splitr est verrouillé"
+          }
+        }
+      }
+    },
+    "Splitr only opens the app and copies the amount. You make the request yourself; Splitr does not log in anywhere." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Splitr only opens the app and copies the amount. You make the request yourself; Splitr does not log in anywhere."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Splitr opent alleen de app en kopieert het bedrag. Het verzoek maak je zelf; Splitr logt nergens in."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Splitr ouvre seulement l’app et copie le montant. Vous créez la demande vous-même ; Splitr ne se connecte nulle part."
           }
         }
       }
@@ -3599,6 +4567,50 @@
         }
       }
     },
+    "Thanks, everyone!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thanks, everyone!"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dank jullie!"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merci à tous !"
+          }
+        }
+      }
+    },
+    "The link is recognised and placed with %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The link is recognised and placed with %@."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De link wordt herkend en bij %@ gezet."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le lien est reconnu et associé à %@."
+          }
+        }
+      }
+    },
     "The receipt is only read on your phone." : {
       "localizations" : {
         "en" : {
@@ -3727,6 +4739,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cochez les paiements, recevez un rappel et voyez tout sur votre Apple Watch et dans le widget."
+          }
+        }
+      }
+    },
+    "Tikkie" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tikkie"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tikkie"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tikkie"
           }
         }
       }
@@ -3929,6 +4963,28 @@
         }
       }
     },
+    "Use it for %@ (%@)?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use it for %@ (%@)?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gebruiken voor %@ (%@)?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’utiliser pour %@ (%@) ?"
+          }
+        }
+      }
+    },
     "Used for every new receipt; you can change it per receipt." : {
       "localizations" : {
         "en" : {
@@ -3947,6 +5003,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Utilisé pour chaque nouveau ticket ; modifiable par ticket."
+          }
+        }
+      }
+    },
+    "Used for people without their own link." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Used for people without their own link."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voor wie geen eigen link heeft."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pour les personnes sans lien propre."
           }
         }
       }
@@ -4321,6 +5399,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "tous les tickets"
+          }
+        }
+      }
+    },
+    "bunq" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bunq"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bunq"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bunq"
           }
         }
       }

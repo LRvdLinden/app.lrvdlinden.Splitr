@@ -27,6 +27,8 @@ enum SettingsKey {
     static let onboardingDone = "onboarding.done"
     static let myName = "profile.name"
     static let payLink = "split.payLink"
+    static let payApp = "split.payApp"
+    static let perPersonLinks = "split.perPersonLinks"
     static let defaultTip = "split.defaultTip"
     static let reminderDays = "reminder.days"
     static let faceID = "security.faceID"

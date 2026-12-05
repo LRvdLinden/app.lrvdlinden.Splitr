@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.0 (build 3)
+
+- Betaalverzoek per persoon: iedereen krijgt een eigen Tikkie- of betaallink, zo zie je wie betaald heeft
+- "Maak Tikkie": Splitr kopieert het bedrag, zet de omschrijving klaar en opent Tikkie of je bankapp
+- Terug in Splitr wordt een nieuwe link op het klembord herkend; met één tik op Plakken staat hij bij de goede persoon
+- Groepsbericht en herinneringen per persoon bevatten ieders eigen link
+- Kies je betaalapp in Instellingen: Tikkie, ING, Rabobank, ABN AMRO, bunq, KBC, Belfius of een andere app of link
+- Splitr logt nergens in; het verzoek maak je zelf in je eigen app
+
 ## 1.0.0 (build 2)
 
 - Nieuw startscherm als dashboard: nog te ontvangen, al ontvangen en open bonnen in één oogopslag

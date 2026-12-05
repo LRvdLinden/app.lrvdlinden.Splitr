@@ -10,6 +10,12 @@ struct ShareBillView: View {
 
     @Environment(\.modelContext) private var context
     @Environment(\.openURL) private var openURL
+    @Environment(\.scenePhase) private var scenePhase
+    @AppStorage(SettingsKey.payApp) private var payAppRaw = PayApp.tikkie.rawValue
+    @AppStorage(SettingsKey.perPersonLinks) private var perPersonLinks = true
+    @State private var tracker = PaymentRequestTracker()
+    @State private var requestPerson: Participant?
+    @State private var linkTrigger = 0
     @State private var copied = false
     @State private var paidTrigger = 0
     @State private var showReceipt = false
@@ -42,23 +48,62 @@ struct ShareBillView: View {
                 }
             }
 
-            Section {
-                TextField("Paste your Tikkie or payment link", text: $bill.payLink, axis: .vertical)
-                    .keyboardType(.URL)
-                    .textInputAutocapitalization(.never)
-                    .autocorrectionDisabled()
-                Button {
-                    UIPasteboard.general.string = bill.groupAmountsText()
-                    openURL(SplitrLinks.tikkieApp) { accepted in
-                        if !accepted { openURL(SplitrLinks.tikkieStore) }
+            if perPersonLinks {
+                let debtors = debtorShares(shares)
+                if tracker.linkReady, !debtors.isEmpty {
+                    Section {
+                        LinkFoundBanner(people: debtors, initialID: tracker.pendingID,
+                                        assign: { person, link in
+                                            person.payLink = link
+                                            try? context.save()
+                                            tracker.clear()
+                                            linkTrigger += 1
+                                        },
+                                        dismiss: { tracker.clear() })
+                            .listRowInsets(EdgeInsets())
+                            .listRowBackground(Color.clear)
                     }
-                } label: {
-                    Label("Open Tikkie", systemImage: "arrow.up.forward.app")
                 }
-            } header: {
-                Text("Payment link")
-            } footer: {
-                Text("Create a payment request in Tikkie or your banking app and paste the link here; Splitr adds it to the message. When you open Tikkie, the amounts per person are copied for you.")
+                if !debtors.isEmpty {
+                    Section {
+                        ForEach(debtors, id: \.0.id) { person, cents in
+                            PaymentRequestRow(person: person, cents: cents, app: payApp) {
+                                requestPerson = person
+                            }
+                        }
+                    } header: {
+                        Text("Payment request per person")
+                    } footer: {
+                        Text("Everyone gets their own link, so you can see who has paid. Splitr copies the amount and opens \(payApp.name); you make the request yourself.")
+                    }
+                }
+                Section {
+                    TextField("One link for everyone (optional)", text: $bill.payLink, axis: .vertical)
+                        .keyboardType(.URL)
+                        .textInputAutocapitalization(.never)
+                        .autocorrectionDisabled()
+                } footer: {
+                    Text("Used for people without their own link.")
+                }
+            } else {
+                Section {
+                    TextField("Paste your Tikkie or payment link", text: $bill.payLink, axis: .vertical)
+                        .keyboardType(.URL)
+                        .textInputAutocapitalization(.never)
+                        .autocorrectionDisabled()
+                    if payApp.canOpen {
+                        Button {
+                            UIPasteboard.general.string = bill.groupAmountsText()
+                            payApp.open(with: openURL)
+                        } label: {
+                            Label("Open \(payApp.name)", systemImage: "arrow.up.forward.app")
+                        }
+                    }
+                } header: {
+                    Text("Payment link")
+                } footer: {
+                    Text("Create a payment request in Tikkie or your banking app and paste the link here; Splitr adds it to the message. When you open the app, the amounts per person are copied for you.")
+                }
             }
 
             Section {
@@ -143,6 +188,14 @@ struct ShareBillView: View {
         .navigationTitle(isNew ? Text("Share") : Text(verbatim: bill.displayTitle))
         .navigationBarTitleDisplayMode(.inline)
         .sensoryFeedback(.success, trigger: paidTrigger)
+        .sensoryFeedback(.success, trigger: linkTrigger)
+        .sheet(item: $requestPerson) { person in
+            PaymentRequestSheet(person: person, bill: bill,
+                                cents: shares[person.id]?.totalCents ?? 0, tracker: tracker)
+        }
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .active { tracker.check() }
+        }
         .toolbar {
             if let onDone {
                 ToolbarItem(placement: .confirmationAction) {
@@ -241,6 +294,18 @@ struct PaymentRow: View {
     }
 }
 
+extension ShareBillView {
+    private var payApp: PayApp { PayApp(rawValue: payAppRaw) ?? .tikkie }
+
+    /// Iedereen behalve jij met een deel groter dan nul.
+    private func debtorShares(_ shares: [UUID: SplitShare]) -> [(Participant, Int)] {
+        bill.sortedParticipants.compactMap { person in
+            let cents = shares[person.id]?.totalCents ?? 0
+            return (!person.isMe && cents > 0) ? (person, cents) : nil
+        }
+    }
+}
+
 struct BillDetailView: View {
     let bill: Bill
     var body: some View { ShareBillView(bill: bill, isNew: false) }
@@ -248,18 +313,40 @@ struct BillDetailView: View {
 
 extension Bill {
     /// Kant-en-klaar bericht voor WhatsApp, iMessage of Tikkie.
-    func groupMessage() -> String {
+    func groupMessage(perPerson: Bool = PayApp.perPersonLinks) -> String {
         let s = shares
         let dateText = date.formatted(.dateTime.weekday(.abbreviated).day().month(.abbreviated))
-        var lines = ["\(displayTitle), \(dateText)", groupAmountsText(shares: s)]
-        if tipCents > 0 {
-            lines.append(String(localized: "Total \(Money.plain(grandTotalCents)) incl. \(Money.plain(tipCents)) tip."))
-        } else {
-            lines.append(String(localized: "Total \(Money.plain(grandTotalCents))."))
+        let totalLine = tipCents > 0
+            ? String(localized: "Total \(Money.plain(grandTotalCents)) incl. \(Money.plain(tipCents)) tip.")
+            : String(localized: "Total \(Money.plain(grandTotalCents)).")
+        let open = sortedParticipants.filter { !$0.isMe && !$0.isPaid && (s[$0.id]?.totalCents ?? 0) > 0 }
+
+        // Met eigen links: per persoon het bedrag met de eigen link eronder.
+        if perPerson, open.contains(where: \.hasOwnPayLink) {
+            var lines = ["\(displayTitle), \(dateText)", totalLine, ""]
+            for person in sortedParticipants {
+                let cents = s[person.id]?.totalCents ?? 0
+                guard cents > 0 else { continue }
+                let amount = "\(person.name) \(Money.plain(cents))"
+                if person.isMe || !person.isPaid && !open.contains(where: { $0.id == person.id }) {
+                    lines.append(amount)
+                } else if person.isPaid {
+                    lines.append(String(localized: "\(amount) (paid)"))
+                } else {
+                    lines.append(amount)
+                    let link = person.effectivePayLink
+                    if !link.isEmpty { lines.append(link) }
+                    lines.append("")
+                }
+            }
+            if lines.last == "" { lines.removeLast() }
+            lines.append(String(localized: "Thanks, everyone!"))
+            return lines.joined(separator: "\n")
         }
-        let debtors = sortedParticipants.filter { !$0.isMe && !$0.isPaid && (s[$0.id]?.totalCents ?? 0) > 0 }.map(\.name)
-        if !debtors.isEmpty {
-            let names = ListFormatter.localizedString(byJoining: debtors)
+
+        var lines = ["\(displayTitle), \(dateText)", groupAmountsText(shares: s), totalLine]
+        if !open.isEmpty {
+            let names = ListFormatter.localizedString(byJoining: open.map(\.name))
             let link = payLink.trimmingCharacters(in: .whitespacesAndNewlines)
             if link.isEmpty {
                 lines.append(String(localized: "\(names): could you transfer your share? Thanks!"))

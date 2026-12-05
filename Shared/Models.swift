@@ -137,6 +137,8 @@ final class Participant {
     var paidAt: Date?
     var sortOrder: Int = 0
     var createdAt: Date = Date.now
+    /// Eigen Tikkie- of betaallink voor alleen deze persoon (build 3).
+    var payLink: String = ""
     var bill: Bill?
 
     init(name: String, colorIndex: Int, isMe: Bool = false, sortOrder: Int = 0) {
@@ -152,6 +154,15 @@ final class Participant {
         let t = name.trimmingCharacters(in: .whitespaces)
         return t.isEmpty ? "?" : String(t.prefix(1)).uppercased()
     }
+
+    /// De eigen link van deze persoon, anders de link van de bon.
+    var effectivePayLink: String {
+        let own = payLink.trimmingCharacters(in: .whitespacesAndNewlines)
+        if !own.isEmpty { return own }
+        return (bill?.payLink ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    var hasOwnPayLink: Bool { !payLink.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
 
     func setPaid(_ paid: Bool) {
         isPaid = paid

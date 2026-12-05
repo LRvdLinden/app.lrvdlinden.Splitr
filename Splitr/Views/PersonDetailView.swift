@@ -142,7 +142,7 @@ struct PersonDetailView: View {
         for entry in person.open {
             let date = entry.bill.date.formatted(.dateTime.day().month(.abbreviated))
             var line = "\(entry.bill.displayTitle) (\(date)) \(Money.plain(entry.cents))"
-            let link = entry.bill.payLink.trimmingCharacters(in: .whitespacesAndNewlines)
+            let link = entry.participant.effectivePayLink
             if !link.isEmpty { line += "\n\(link)" }
             lines.append(line)
         }
