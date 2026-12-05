@@ -30,7 +30,9 @@
   "spContactH": "Contact",
   "spContact": "Contactez-nous via <a href=\"https://lrvdlinden.app\">lrvdlinden.app</a>.",
   "pvH7": "Cookies",
-  "pvP7": "Ce site ne dépose aucun cookie de pistage ou publicitaire. Nous gardons seulement votre choix de cookies dans votre navigateur, pour ne pas vous le redemander. Votre choix de langue ne vaut que pour la visite en cours."
+  "pvP7": "Ce site ne dépose aucun cookie de pistage ou publicitaire. Nous gardons seulement votre choix de cookies dans votre navigateur, pour ne pas vous le redemander. Votre choix de langue ne vaut que pour la visite en cours.",
+  "sq6": "Comment partager le ticket en image ou en PDF ?",
+  "sa6": "Ouvrez le ticket et touchez Partager dans WhatsApp : le ticket part en image avec des points de couleur par ligne et, en bas, qui est quel point. Le message est aussi dans votre presse-papiers, au cas où seule l’image arrive. Avec Partager par e-mail, le ticket est joint en PDF."
  },
  "en": {
   "pvTitle": "Privacy policy",
@@ -63,7 +65,9 @@
   "spContactH": "Contact",
   "spContact": "Get in touch via <a href=\"https://lrvdlinden.app\">lrvdlinden.app</a>.",
   "pvH7": "Cookies",
-  "pvP7": "This website sets no tracking or advertising cookies. We only keep your cookie choice in your browser so we don’t ask again. Your language choice only applies to your current visit."
+  "pvP7": "This website sets no tracking or advertising cookies. We only keep your cookie choice in your browser so we don’t ask again. Your language choice only applies to your current visit.",
+  "sq6": "How do I share the receipt as a picture or PDF?",
+  "sa6": "Open the receipt and tap Share in WhatsApp: the receipt goes along as a picture with coloured dots per line and, below, who is which dot. The message is also on your clipboard, in case only the picture arrives. With Share via mail the receipt is attached as a PDF."
  },
  "nl": {
   "pvDate": "Laatst bijgewerkt op 5 december 2026",
@@ -96,6 +100,8 @@
   "pvTitle": "Privacyverklaring",
   "spTitle": "Support",
   "pvH7": "Cookies",
-  "pvP7": "Deze website plaatst geen tracking- of advertentiecookies. We bewaren alleen je cookiekeuze in je browser, zodat we het niet elke keer opnieuw vragen. Je taalkeuze geldt alleen voor je huidige bezoek."
+  "pvP7": "Deze website plaatst geen tracking- of advertentiecookies. We bewaren alleen je cookiekeuze in je browser, zodat we het niet elke keer opnieuw vragen. Je taalkeuze geldt alleen voor je huidige bezoek.",
+  "sq6": "Hoe deel ik de bon als afbeelding of PDF?",
+  "sa6": "Open de bon en tik op Deel in WhatsApp: de bon gaat mee als afbeelding met gekleurde puntjes per regel en onderaan wie welk puntje is. Het bericht staat ook op je klembord, voor als alleen de afbeelding aankomt. Met Deel via mail zit de bon als PDF in de bijlage."
  }
 }

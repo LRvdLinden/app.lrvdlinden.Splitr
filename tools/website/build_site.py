@@ -510,7 +510,7 @@ def main():
                    "Splitr verzamelt geen persoonsgegevens: geen account, geen server, geen tracking.", "privacy/")
     support = page(SUPPORT, "../", "Support | Splitr",
                    "Hulp bij Splitr: online bonnen toevoegen, Tikkie gebruiken, iCloud-sync en herinneringen.", "support/",
-                   faq=faq("sq", "sa", 5, "    "))
+                   faq=faq("sq", "sa", 6, "    "))
     for name, content in [("index.html", index), ("privacy/index.html", privacy), ("support/index.html", support)]:
         left = re.findall(r"\{\{\w+\}\}", content)
         assert not left, (name, left)
