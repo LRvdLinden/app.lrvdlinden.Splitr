@@ -37,6 +37,7 @@ De officiële Tikkie-API is alleen voor zakelijke klanten met een Tikkie Busines
 | `SplitrShare/` | delen-extensie (`.share`) |
 | `Config/` | Info.plist-aanvullingen en entitlements |
 | `Design/` | bron-SVG's van de iconen |
+| `website/` | website splitr.lrvdlinden.app (statisch: HTML, CSS, JS; NL/FR/EN) |
 | `tools/` | scripts om project, assets en vertalingen te genereren |
 
 Capabilities: iCloud (CloudKit, container `iCloud.app.lrvdlinden.splitr`), Push Notifications (voor CloudKit-sync), App Group `group.app.lrvdlinden.splitr`.
@@ -52,5 +53,9 @@ python3 tools/build_strings.py        # String Catalogs (en/nl/fr) + controle op
 Het project gebruikt gesynchroniseerde mappen (Xcode 16+): nieuwe bestanden in een map horen automatisch bij het juiste target.
 
 ---
+
+## Website
+
+`website/` is de complete site voor https://splitr.lrvdlinden.app: home, `privacy/` en `support/` (waar de app naar linkt), in het Nederlands, Frans en Engels (taalkeuze rechtsboven, automatisch op basis van de browser). Geen cookies, geen tracking; de lettertypen staan in `website/fonts/` (OFL). Upload de inhoud van de map naar de webroot van het subdomein.
 
 Gemaakt door [LRvdLinden](https://lrvdlinden.app).
