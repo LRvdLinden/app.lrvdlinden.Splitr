@@ -129,6 +129,10 @@ struct WhatsNewView: View {
     }
 
     private let items: [(String, LocalizedStringKey, LocalizedStringKey)] = [
+        ("chart.pie.fill", "Dashboard",
+         "See at a glance what is still open, what you have received and who still has to pay you, across all receipts."),
+        ("person.crop.circle.badge.checkmark", "Per person",
+         "Open someone to see their receipts, tick everything off at once or send a reminder in WhatsApp."),
         ("doc.text.viewfinder", "Scan, photo or PDF",
          "Scan a paper receipt or open a photo or PDF of an online receipt. Everything is read on your phone."),
         ("person.3.fill", "Fair splitting",

@@ -14,7 +14,7 @@ PROJ = os.path.join(ROOT, "Splitr.xcodeproj")
 
 TEAM = "EU3UY476T6"
 VERSION = "1.0.0"
-BUILD = "1"
+BUILD = "2"
 BUNDLE = "app.lrvdlinden.splitr"
 
 

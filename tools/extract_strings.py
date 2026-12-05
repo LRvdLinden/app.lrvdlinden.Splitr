@@ -18,7 +18,7 @@ TUPLE_RE = re.compile(r'\("[\w.\-]+", ' + LIT + r',\s*\n?\s*' + LIT + r'\)')
 RET_RE = re.compile(r'return ' + LIT)
 LOC_RE = re.compile(r'String\(localized: ' + LIT)
 
-INT_EXPR = {"bill.unassignedItems.count", "people", "paid", "others.count", "open", "count", "bill.unassignedItems.count"}
+INT_EXPR = {"ledger.debtors.count", "ledger.openBillCount", "ledger.draftCount", "days", "person.open.count", "bills.count", "Ledger.daysSince(entry.bill.date)", "bill.unassignedItems.count", "people", "paid", "others.count", "open", "count", "bill.unassignedItems.count"}
 
 
 def normalize(s):
