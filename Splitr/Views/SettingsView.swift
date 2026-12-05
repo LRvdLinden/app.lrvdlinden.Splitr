@@ -156,6 +156,8 @@ struct WhatsNewView: View {
     }
 
     private let items: [(String, LocalizedStringKey, LocalizedStringKey)] = [
+        ("photo.on.rectangle", "Receipt as picture with dots",
+         "Share in WhatsApp now sends the receipt as a picture with coloured dots per line; Share via mail adds the receipt as a PDF attachment."),
         ("trash", "Delete receipts and people",
          "Swipe a receipt to delete it, delete it from its detail screen, or remove someone from one or all receipts."),
         ("link", "A payment link per person",

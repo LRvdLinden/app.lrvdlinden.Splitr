@@ -1,3 +1,4 @@
+import MessageUI
 import SwiftData
 import SwiftUI
 
@@ -21,6 +22,11 @@ struct ShareBillView: View {
     @State private var showReceipt = false
     @State private var permissionDenied = false
     @State private var confirmDelete = false
+    @State private var sharePayload: SharePayload?
+    @State private var mailDraft: MailDraft?
+    @State private var preview: UIImage?
+    @State private var showPreview = false
+    @AppStorage(SettingsKey.myName) private var myName = ""
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
@@ -109,6 +115,28 @@ struct ShareBillView: View {
             }
 
             Section {
+                Button { showPreview = true } label: {
+                    HStack(spacing: 14) {
+                        Group {
+                            if let preview {
+                                Image(uiImage: preview).resizable().scaledToFit()
+                            } else {
+                                Color(light: 0x0F7A5C, dark: 0x13866A)
+                            }
+                        }
+                        .frame(width: 72, height: 90)
+                        .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text("Receipt as picture").font(.body.weight(.semibold)).foregroundStyle(.primary)
+                            Text("Every line with the dots of who had it, and below who is which dot.")
+                                .font(.footnote).foregroundStyle(.secondary)
+                        }
+                    }
+                }
+                .buttonStyle(.plain)
+            }
+
+            Section {
                 Text(verbatim: message)
                     .font(.callout)
                     .textSelection(.enabled)
@@ -128,23 +156,19 @@ struct ShareBillView: View {
                     }
                 }
                 .sensoryFeedback(.success, trigger: copied)
-                Button {
-                    var allowed = CharacterSet.urlQueryAllowed
-                    allowed.remove(charactersIn: "&+=?#")
-                    let text = message.addingPercentEncoding(withAllowedCharacters: allowed) ?? ""
-                    if let url = URL(string: "whatsapp://send?text=\(text)") {
-                        openURL(url) { accepted in
-                            if !accepted { UIPasteboard.general.string = message; copied = true }
-                        }
-                    }
-                } label: {
+                Button { shareImage(message: message) } label: {
                     Label("Share in WhatsApp", systemImage: "bubble.left.and.bubble.right")
+                }
+                Button { shareMail(message: message) } label: {
+                    Label("Share via mail", systemImage: "envelope")
                 }
                 ShareLink(item: message) {
                     Label("Share", systemImage: "square.and.arrow.up")
                 }
             } header: {
                 Text("Message for the group")
+            } footer: {
+                Text("WhatsApp gets the receipt as a picture with the message; the message is also copied in case only the picture arrives. Mail gets the receipt as a PDF attachment.")
             }
 
             Section {
@@ -211,6 +235,19 @@ struct ShareBillView: View {
             }
         }
         .sheet(isPresented: $showReceipt) { ReceiptImageView(data: bill.receiptImage) }
+        .sheet(item: $sharePayload) { payload in
+            ActivityView(items: payload.items).ignoresSafeArea()
+        }
+        .sheet(item: $mailDraft) { draft in
+            MailComposeView(draft: draft).ignoresSafeArea()
+        }
+        .sheet(isPresented: $showPreview) { ReceiptPicturePreview(bill: bill) }
+        .task(id: message) {
+            let data = ReceiptShareData(bill: bill)
+            let renderer = ImageRenderer(content: ReceiptImageCard(data: data))
+            renderer.scale = 1
+            preview = renderer.uiImage
+        }
         .confirmationDialog("Delete this receipt?", isPresented: $confirmDelete, titleVisibility: .visible) {
             Button("Delete", role: .destructive) {
                 let target = bill
@@ -316,6 +353,34 @@ struct PaymentRow: View {
 extension ShareBillView {
     private var payApp: PayApp { PayApp(rawValue: payAppRaw) ?? .tikkie }
 
+    /// Afbeelding van de bon plus het bericht, via het deelmenu (WhatsApp).
+    private func shareImage(message: String) {
+        UIPasteboard.general.string = message
+        var items: [Any] = []
+        if let url = ReceiptFiles.image(for: bill) { items.append(url) }
+        items.append(message)
+        sharePayload = SharePayload(items: items)
+    }
+
+    /// Mail met het bericht en de bon als PDF in de bijlage.
+    private func shareMail(message: String) {
+        let pdf = ReceiptFiles.pdf(for: bill)
+        let dateText = bill.date.formatted(.dateTime.weekday(.abbreviated).day().month(.abbreviated))
+        let subject = String(localized: "\(bill.displayTitle), \(dateText): your share")
+        var body = String(localized: "Hi all,") + "\n\n" + message + "\n\n"
+            + String(localized: "The receipt with who had what is attached.")
+        let name = myName.trimmingCharacters(in: .whitespacesAndNewlines)
+        if !name.isEmpty { body += "\n\n" + String(localized: "Regards,") + "\n" + name }
+        if MFMailComposeViewController.canSendMail() {
+            mailDraft = MailDraft(subject: subject, body: body, attachment: pdf.data, fileName: pdf.name)
+        } else {
+            var items: [Any] = []
+            if let url = ReceiptFiles.write(pdf.data, name: pdf.name) { items.append(url) }
+            items.append(body)
+            sharePayload = SharePayload(items: items)
+        }
+    }
+
     /// Iedereen behalve jij met een deel groter dan nul.
     private func debtorShares(_ shares: [UUID: SplitShare]) -> [(Participant, Int)] {
         bill.sortedParticipants.compactMap { person in
@@ -383,5 +448,46 @@ extension Bill {
         return sortedParticipants
             .map { "\($0.name) \(Money.plain(s[$0.id]?.totalCents ?? 0))" }
             .joined(separator: " · ")
+    }
+}
+
+/// Grote weergave van de bon-afbeelding, met delen.
+struct ReceiptPicturePreview: View {
+    let bill: Bill
+    @Environment(\.dismiss) private var dismiss
+    @State private var image: UIImage?
+    @State private var fileURL: URL?
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                if let image {
+                    Image(uiImage: image).resizable().scaledToFit()
+                        .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+                        .padding()
+                        .accessibilityLabel(Text("Receipt as picture"))
+                } else {
+                    ProgressView().padding(40)
+                }
+            }
+            .navigationTitle("Receipt as picture")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) { Button("Done") { dismiss() } }
+                if let fileURL {
+                    ToolbarItem(placement: .primaryAction) {
+                        ShareLink(item: fileURL) { Image(systemName: "square.and.arrow.up") }
+                            .accessibilityLabel(Text("Share"))
+                    }
+                }
+            }
+            .task {
+                let data = ReceiptShareData(bill: bill)
+                let renderer = ImageRenderer(content: ReceiptImageCard(data: data))
+                renderer.scale = 3
+                image = renderer.uiImage
+                if let png = image?.pngData() { fileURL = ReceiptFiles.write(png, name: data.fileStem + ".png") }
+            }
+        }
     }
 }

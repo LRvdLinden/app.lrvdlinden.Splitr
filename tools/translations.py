@@ -2,6 +2,22 @@
 # Plurals: sleutel → {"en": (one, other), "nl": (one, other), "fr": (one, other)}.
 
 T = {
+    'Tip, split in proportion': ('Fooi, naar verhouding', 'Pourboire, au prorata'),
+    'Who is which dot': ('Wie is welk puntje', 'Qui est quel point'),
+    'paid': ('betaald', 'payé'),
+    'Split with Splitr': ('Verdeeld met Splitr', 'Partagé avec Splitr'),
+    'Split of the bill': ('Verdeling van de rekening', 'Partage de l’addition'),
+    'Shared lines are split equally, the tip in proportion to what everyone had. Made with Splitr, splitr.lrvdlinden.app': ('Gedeelde regels zijn gelijk verdeeld, de fooi naar verhouding van wat ieder had. Gemaakt met Splitr, splitr.lrvdlinden.app', 'Les lignes partagées sont réparties à parts égales, le pourboire au prorata de ce que chacun a pris. Créé avec Splitr, splitr.lrvdlinden.app'),
+    'Receipt as picture': ('Bon als afbeelding', 'Ticket en image'),
+    'Every line with the dots of who had it, and below who is which dot.': ('Elke regel met de puntjes van wie het had, en onderaan wie welk puntje is.', 'Chaque ligne avec les points de qui l’a pris, et en bas qui est quel point.'),
+    'Share via mail': ('Deel via mail', 'Partager par e-mail'),
+    'WhatsApp gets the receipt as a picture with the message; the message is also copied in case only the picture arrives. Mail gets the receipt as a PDF attachment.': ('WhatsApp krijgt de bon als afbeelding met het bericht; het bericht wordt ook gekopieerd voor als alleen de afbeelding aankomt. Mail krijgt de bon als PDF in de bijlage.', 'WhatsApp reçoit le ticket en image avec le message ; le message est aussi copié au cas où seule l’image arrive. L’e-mail reçoit le ticket en PDF joint.'),
+    '%@, %@: your share': ('%@, %@: jouw deel', '%@, %@ : votre part'),
+    'Hi all,': ('Hoi allemaal,', 'Bonjour à tous,'),
+    'The receipt with who had what is attached.': ('De bon met wie wat had zit in de bijlage.', 'Le ticket avec qui a pris quoi est en pièce jointe.'),
+    'Regards,': ('Groet,', 'Bien à vous,'),
+    'Receipt as picture with dots': ('Bon als afbeelding met puntjes', 'Ticket en image avec des points'),
+    'Share in WhatsApp now sends the receipt as a picture with coloured dots per line; Share via mail adds the receipt as a PDF attachment.': ('Delen in WhatsApp stuurt nu de bon als afbeelding met gekleurde puntjes per regel; Deel via mail zet de bon als PDF in de bijlage.', 'Partager dans WhatsApp envoie maintenant le ticket en image avec des points de couleur par ligne ; Partager par e-mail joint le ticket en PDF.'),
     'Delete receipt': ('Verwijder bon', 'Supprimer le ticket'),
     'Remove from receipt': ('Uit bon halen', 'Retirer du ticket'),
     'Remove %@ from all receipts': ('Haal %@ uit alle bonnen', 'Retirer %@ de tous les tickets'),
@@ -249,6 +265,7 @@ T = {
 }
 
 PLURALS = {
+    "%lld people": {"en": ("%lld person", "%lld people"), "nl": ("%lld persoon", "%lld personen"), "fr": ("%lld personne", "%lld personnes")},
     "%lld days open": {
         "en": ("%lld day open", "%lld days open"),
         "nl": ("%lld dag open", "%lld dagen open"),

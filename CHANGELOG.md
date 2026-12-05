@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.0 (build 5)
+
+- Delen in WhatsApp stuurt de bon als afbeelding in Splitr-stijl: elke regel met gekleurde puntjes (met letter) van wie het had, onderaan wie welk puntje is en ieders bedrag
+- Het bericht met ieders betaallink gaat mee en wordt ook gekopieerd, voor als alleen de afbeelding aankomt
+- Nieuw: Deel via mail, met het bericht in de mail en de bon als A4-PDF in de bijlage (met aanklikbare betaallinks)
+- Voorbeeld van de bon-afbeelding op het deelscherm, ook los te delen
+
 ## 1.0.0 (build 4)
 
 - Bonnen verwijderen: veeg in het dashboard of in Alle bonnen, of tik op Verwijder bon onderaan een bon

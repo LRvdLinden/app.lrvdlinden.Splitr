@@ -89,6 +89,28 @@
         }
       }
     },
+    "%@, %@: your share" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, %@: your share"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, %@: jouw deel"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, %@ : votre part"
+          }
+        }
+      }
+    },
     "%@: could you pay your share via this link? Thanks!" : {
       "localizations" : {
         "en" : {
@@ -343,6 +365,70 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld sur %lld ont payé"
+          }
+        }
+      }
+    },
+    "%lld people" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld person"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld people"
+                }
+              }
+            }
+          }
+        },
+        "nl" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld persoon"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld personen"
+                }
+              }
+            }
+          }
+        },
+        "fr" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld personne"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld personnes"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld personnes"
+                }
+              }
+            }
           }
         }
       }
@@ -1555,6 +1641,28 @@
         }
       }
     },
+    "Every line with the dots of who had it, and below who is which dot." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Every line with the dots of who had it, and below who is which dot."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elke regel met de puntjes van wie het had, en onderaan wie welk puntje is."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chaque ligne avec les points de qui l’a pris, et en bas qui est quel point."
+          }
+        }
+      }
+    },
     "Everyone" : {
       "localizations" : {
         "en" : {
@@ -1967,6 +2075,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Salut %@, tu me dois encore %@ :"
+          }
+        }
+      }
+    },
+    "Hi all," : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hi all,"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoi allemaal,"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bonjour à tous,"
           }
         }
       }
@@ -3555,6 +3685,50 @@
         }
       }
     },
+    "Receipt as picture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Receipt as picture"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bon als afbeelding"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ticket en image"
+          }
+        }
+      }
+    },
+    "Receipt as picture with dots" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Receipt as picture with dots"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bon als afbeelding met puntjes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ticket en image avec des points"
+          }
+        }
+      }
+    },
     "Receipt not found" : {
       "localizations" : {
         "en" : {
@@ -3639,6 +3813,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tickets récents"
+          }
+        }
+      }
+    },
+    "Regards," : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regards,"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Groet,"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bien à vous,"
           }
         }
       }
@@ -4303,6 +4499,50 @@
         }
       }
     },
+    "Share in WhatsApp now sends the receipt as a picture with coloured dots per line; Share via mail adds the receipt as a PDF attachment." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share in WhatsApp now sends the receipt as a picture with coloured dots per line; Share via mail adds the receipt as a PDF attachment."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delen in WhatsApp stuurt nu de bon als afbeelding met gekleurde puntjes per regel; Deel via mail zet de bon als PDF in de bijlage."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partager dans WhatsApp envoie maintenant le ticket en image avec des points de couleur par ligne ; Partager par e-mail joint le ticket en PDF."
+          }
+        }
+      }
+    },
+    "Share via mail" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share via mail"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deel via mail"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partager par e-mail"
+          }
+        }
+      }
+    },
     "Share with your group" : {
       "localizations" : {
         "en" : {
@@ -4369,6 +4609,28 @@
         }
       }
     },
+    "Shared lines are split equally, the tip in proportion to what everyone had. Made with Splitr, splitr.lrvdlinden.app" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shared lines are split equally, the tip in proportion to what everyone had. Made with Splitr, splitr.lrvdlinden.app"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gedeelde regels zijn gelijk verdeeld, de fooi naar verhouding van wat ieder had. Gemaakt met Splitr, splitr.lrvdlinden.app"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les lignes partagées sont réparties à parts égales, le pourboire au prorata de ce que chacun a pris. Créé avec Splitr, splitr.lrvdlinden.app"
+          }
+        }
+      }
+    },
     "Show the welcome screen" : {
       "localizations" : {
         "en" : {
@@ -4431,6 +4693,50 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Partager"
+          }
+        }
+      }
+    },
+    "Split of the bill" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Split of the bill"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verdeling van de rekening"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partage de l’addition"
+          }
+        }
+      }
+    },
+    "Split with Splitr" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Split with Splitr"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verdeeld met Splitr"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partagé avec Splitr"
           }
         }
       }
@@ -4853,6 +5159,28 @@
         }
       }
     },
+    "The receipt with who had what is attached." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The receipt with who had what is attached."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De bon met wie wat had zit in de bijlage."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le ticket avec qui a pris quoi est en pièce jointe."
+          }
+        }
+      }
+    },
     "The receipts stay. What only this person had is no longer assigned; shared lines are split among the others." : {
       "localizations" : {
         "en" : {
@@ -5025,6 +5353,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pourboire"
+          }
+        }
+      }
+    },
+    "Tip, split in proportion" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tip, split in proportion"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fooi, naar verhouding"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pourboire, au prorata"
           }
         }
       }
@@ -5403,6 +5753,28 @@
         }
       }
     },
+    "WhatsApp gets the receipt as a picture with the message; the message is also copied in case only the picture arrives. Mail gets the receipt as a PDF attachment." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WhatsApp gets the receipt as a picture with the message; the message is also copied in case only the picture arrives. Mail gets the receipt as a PDF attachment."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WhatsApp krijgt de bon als afbeelding met het bericht; het bericht wordt ook gekopieerd voor als alleen de afbeelding aankomt. Mail krijgt de bon als PDF in de bijlage."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WhatsApp reçoit le ticket en image avec le message ; le message est aussi copié au cas où seule l’image arrive. L’e-mail reçoit le ticket en PDF joint."
+          }
+        }
+      }
+    },
     "Who had what and tip" : {
       "localizations" : {
         "en" : {
@@ -5443,6 +5815,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Qui a pris quoi ?"
+          }
+        }
+      }
+    },
+    "Who is which dot" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Who is which dot"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie is welk puntje"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qui est quel point"
           }
         }
       }
@@ -5685,6 +6079,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "bunq"
+          }
+        }
+      }
+    },
+    "paid" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "paid"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "betaald"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "payé"
           }
         }
       }
