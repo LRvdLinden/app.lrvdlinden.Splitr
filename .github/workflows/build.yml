@@ -19,6 +19,10 @@ jobs:
             -destination 'generic/platform=iOS Simulator' -configuration Debug \
             CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build.log | grep -E "error:|warning: .*Swift|BUILD (SUCCEEDED|FAILED)" || true
           grep -q "BUILD SUCCEEDED" build.log
+      - name: Gebouwde onderdelen en waarschuwingen
+        run: |
+          find ~/Library/Developer/Xcode/DerivedData -path "*Debug-*simulator*" \( -name "*.app" -o -name "*.appex" \) -maxdepth 6 | sed 's|.*/Build/Products/||'
+          grep -E "warning:" build.log | grep -v "appintentsmetadataprocessor" | sed 's|.*/Splitr/||' | sort -u | head -60 || true
       - name: Foutmeldingen
         if: failure()
         run: grep -E "error:" build.log | sort -u | head -80 || true
