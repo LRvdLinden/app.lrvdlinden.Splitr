@@ -19,14 +19,20 @@
     nl[key] = el.getAttribute(attr);
   });
 
-  /** Taal van het toestel: eerste ondersteunde taal uit de voorkeuren, anders Engels. */
+  /** Taal van het toestel. Nederlands of Frans in de voorkeuren gaat voor;
+   *  staat het toestel op Engels maar ben je in Nederland of België (regio of
+   *  tijdzone), dan opent de site in het Nederlands. Elders: Engels. */
   const deviceLang = () => {
     const list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
-    for (const l of list) {
-      const code = String(l).slice(0, 2).toLowerCase();
-      if (code === "nl" || code === "fr" || code === "en") return code;
+    const tags = list.map((l) => String(l).toLowerCase());
+    for (const t of tags) {
+      const code = t.slice(0, 2);
+      if (code === "nl" || code === "fr") return code;
     }
-    return "en";
+    let zone = "";
+    try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) { zone = ""; }
+    const local = tags.some((t) => /-(nl|be)\b/.test(t)) || zone === "Europe/Amsterdam" || zone === "Europe/Brussels";
+    return local ? "nl" : "en";
   };
 
   let lang = "nl";
