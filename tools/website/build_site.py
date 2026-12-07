@@ -139,7 +139,8 @@ FOOTER = """<footer class="footer">
 </html>
 """
 
-SOON = """<div class="soon">{phone}<span class="soon__text"><span class="soon__small" data-i18n="soonSmall">{{{{soonSmall}}}}</span><span class="soon__big">App Store</span></span></div>"""
+STORE = "https://apps.apple.com/nl/app/splitr-bon-delen/id6843274771?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6843274771"
+SOON = """<a class="store-badge" href="{store}" rel="noopener" aria-label="{{{{badgeAlt}}}}" data-i18n-attr="aria-label:badgeAlt"><img src="{{{{badgeSrc}}}}" data-i18n-attr="src:badgeSrc" alt="" width="246" height="82"></a>"""
 
 ITEMS = [("Brood met dips", 675, [0, 1, 2]), ("Fles water 1L", 450, [0, 1, 2]),
          ("Pasta al tartufo", 1475, [0]), ("Coca-Cola", 250, [0]), ("Caesar salad", 1250, [1]),
@@ -492,12 +493,12 @@ def page(tpl, root, title, desc, path, extra="", **kw):
         topbar=TOPBAR.format(check=CHECK),
         nav=NAV.format(root=root, logo=LOGO),
         footer=FOOTER.format(root=root, logo=LOGO),
-        check=CHECK, logo=LOGO, soon=SOON.format(phone=PHONE), **kw)
+        check=CHECK, logo=LOGO, soon=SOON.format(store=STORE), **kw)
     return fill(tpl.format(**parts))
 
 
 JSONLD = """<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Splitr: Bon delen","applicationCategory":"FinanceApplication","operatingSystem":"iOS 17, watchOS 10","description":"Scan de bon, tik aan wie wat had en deel het bericht met je Tikkie-link.","url":"https://splitr.lrvdlinden.app/","author":{"@type":"Person","name":"LRvdLinden","url":"https://lrvdlinden.app"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Splitr: Bon delen","applicationCategory":"FinanceApplication","operatingSystem":"iOS 17, watchOS 10","description":"Scan de bon, tik aan wie wat had en deel het bericht met je Tikkie-link.","url":"https://splitr.lrvdlinden.app/","downloadUrl":"https://apps.apple.com/nl/app/splitr-bon-delen/id6843274771","installUrl":"https://apps.apple.com/nl/app/splitr-bon-delen/id6843274771","author":{"@type":"Person","name":"LRvdLinden","url":"https://lrvdlinden.app"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
 </script>
 """
 

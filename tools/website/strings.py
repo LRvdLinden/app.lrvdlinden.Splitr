@@ -11,7 +11,10 @@ S = {
     "tb1": ("Gratis, zonder reclame of tracking", "Gratuit, sans pub ni pistage", "Free, no ads or tracking"),
     "tb2": ("De bon wordt op je telefoon gelezen", "Le ticket est lu sur votre téléphone", "Receipts are read on your phone"),
     "tb3": ("Voor iPhone, iPad en Apple Watch", "Pour iPhone, iPad et Apple Watch", "For iPhone, iPad and Apple Watch"),
-    "soonSmall": ("Binnenkort in de", "Bientôt sur l’", "Coming soon to the"),
+    "badgeSrc": ('https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/nl-nl?releaseDate=1796601600',
+                 'https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/fr-fr?releaseDate=1796601600',
+                 'https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1796601600'),
+    "badgeAlt": ("Download in de App Store", "Télécharger dans l’App Store", "Download on the App Store"),
 
     # hero
     "heroTitle": ("De rekening eerlijk delen, tot op de cent", "L’addition partagée équitablement, au centime près", "Split the bill fairly, down to the cent"),
@@ -173,14 +176,14 @@ S = {
     "a7": ("Op iPhone en iPad met iOS 17 of nieuwer, en op Apple Watch met watchOS 10 of nieuwer.",
            "Sur iPhone et iPad avec iOS 17 ou plus récent, et sur Apple Watch avec watchOS 10 ou plus récent.",
            "On iPhone and iPad with iOS 17 or later, and on Apple Watch with watchOS 10 or later."),
-    "q8": ("Wanneer komt Splitr uit?", "Quand Splitr sort-il ?", "When is Splitr coming out?"),
-    "a8": ("Binnenkort. De app ligt nu bij Apple ter controle.", "Bientôt. L’app est en cours de vérification chez Apple.", "Soon. The app is now with Apple for review."),
+    "q8": ("Waar download ik Splitr?", "Où télécharger Splitr ?", "Where do I download Splitr?"),
+    "a8": ("Gratis in de App Store, voor iPhone, iPad en Apple Watch.", "Gratuitement sur l’App Store, pour iPhone, iPad et Apple Watch.", "Free on the App Store, for iPhone, iPad and Apple Watch."),
 
     # afsluiting
     "ctaTitle": ("Nooit meer rekenen op een servetje", "Fini les calculs sur une serviette", "No more maths on a napkin"),
-    "ctaText": ("Splitr komt binnenkort naar de App Store, voor iPhone, iPad en Apple Watch.",
-                "Splitr arrive bientôt sur l’App Store, pour iPhone, iPad et Apple Watch.",
-                "Splitr is coming soon to the App Store, for iPhone, iPad and Apple Watch."),
+    "ctaText": ("Splitr staat gratis in de App Store, voor iPhone, iPad en Apple Watch.",
+                "Splitr est gratuit sur l’App Store, pour iPhone, iPad et Apple Watch.",
+                "Splitr is free on the App Store, for iPhone, iPad and Apple Watch."),
 
     # footer
     "ftAbout": ("De rekening eerlijk delen, tot op de cent. Gemaakt in Nederland, voor Nederland en België.",

@@ -83,6 +83,8 @@ b, strong { font-weight: 700; }
 .linklike:hover { text-decoration: underline; }
 
 /* "Binnenkort in de App Store": zwart als een winkelbadge, maar zonder Apple-logo */
+.store-badge { display: inline-flex; border-radius: 10px; }
+.store-badge img { display: block; width: 246px; height: 82px; object-fit: contain; }
 .soon { display: inline-flex; align-items: center; gap: var(--s-3); min-height: 56px; padding: var(--s-2) var(--s-5) var(--s-2) var(--s-4); border-radius: 14px; background: var(--c-ink); color: var(--c-white); box-shadow: 0 0 0 1px var(--c-ink-2); }
 .soon .ic { width: 26px; height: 26px; }
 .soon__text { display: grid; line-height: 1.1; }
